@@ -153,6 +153,14 @@ When updating site facts or brand (logo, colors, stats, contact, team bios), kee
 
 ---
 
+## One Vercel function
+
+The Hobby plan allows 12 serverless functions per deployment. Access (`api/access/[action].js`) and admin (`api/admin/[[...path]].js`) are already one function each, and the public URLs are unchanged. Nine functions remain: checkout create, checkout session, Flute config, Flute webhook, course content, access, admin, the lower-limb survey, and small-group signup.
+
+Later, replace those files with a single `api/[[...path]].js` that forwards every `/api/*` request to the Express app in `server/index.js`. Split `app.listen` out of that file first. Move the admin `includeFiles` in `vercel.json` onto the one function. Keep the Flute webhook reading the raw body before JSON parsing, which the Express app already does by mounting that route first. After that change, a new API route does not add a function.
+
+- [ ] Collapse the remaining `api/` files into one Express catch-all
+
 ## My tasks
 
 Add your own items below.
