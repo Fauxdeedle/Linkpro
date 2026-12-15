@@ -1,6 +1,6 @@
 {
   "functions": {
-    "api/admin/**/*.js": {
+    "api/admin/[[...path]].js": {
       "includeFiles": "{content/events/**,components/site-nav.html,components/site-analytics.html,index.html,live-events.html}"
     }
   },

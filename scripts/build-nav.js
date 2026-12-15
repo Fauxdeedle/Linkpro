@@ -18,6 +18,7 @@ const activeByFile = {
   'services.html': 'services',
   'somatherapy.html': 'services',
   'classes.html': 'classes',
+  'small-group-training.html': 'classes',
   'courses.html': 'courses',
   'live-events.html': 'events',
   'blog.html': 'blog',

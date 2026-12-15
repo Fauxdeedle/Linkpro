@@ -493,6 +493,28 @@ Set `SURVEY_NOTIFY_EMAIL` in Vercel (and in local `.env` when testing). The exam
 
 ---
 
+## Small-group training
+
+Public interest page for early morning small-group training with Dr. Max Karish and Dr. Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The page is linked from the bottom of `/classes`. It is not a separate item in the top nav.
+
+- **URL:** `/small-group-training` (`small-group-training.html`)
+- **Local:** `http://localhost:8080/small-group-training`
+- **Production:** `https://www.linkprosport.com/small-group-training`
+
+The form asks for name, email, phone, men's or women's group, and a preferred time (`7–8am`, `8–9am`, or `6–7pm`). All five are required.
+
+Submitting posts to `/api/small-group-training`. The server appends one row, then emails the concierge through Resend. Both have to succeed. If the sheet or the email is not configured, or either call fails, the page asks the visitor to try again. A retry after the row was saved and the email failed can add a second row.
+
+The From address is `ACCESS_EMAIL_FROM`. The To address is `SURVEY_NOTIFY_EMAIL` (the concierge). Reply-To is the signup email.
+
+Rows go on a separate tab, not `Purchases`. The tab defaults to `Small Group Training`. Override the name with `SMALL_GROUP_SHEET_TAB`. The first signup creates the tab when it is missing. Row 1 must stay:
+
+`Timestamp | Name | Email | Phone | Group | Preferred time`
+
+The timestamp is Pacific time. The sheet uses the same service account as Purchases: `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SERVICE_ACCOUNT_EMAIL`, and `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`. Share that spreadsheet with the service-account email as **Editor**. Do not point `SMALL_GROUP_SHEET_TAB` at the Purchases tab.
+
+---
+
 ## Training events
 
 In-person seminars and the Baja retreat each have a page a visitor can open from the live events list at `/live-events`. The homepage leads with the first three events from that same calendar. The in-person seminar list in the homepage courses section is commented out, so those cards do not show there. The pages share one layout: hero, gold rule, gallery when photos exist, a cream details block, the instructor, and a register band. Colors match the homepage (charcoal, cream, gold). Online courses stay on `/courses`.

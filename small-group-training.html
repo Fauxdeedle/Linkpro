@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.png?v=2" type="image/png" sizes="468x468">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<title>Small-Group Training — LINK Pro</title>
+<meta name="description" content="Early morning small-group training is coming to LINK. Groups of 1 to 6 with Dr. Max Karish and Dr. Rex Butler include sauna and cold plunge.">
+<link rel="stylesheet" href="/css/site-fonts.css">
+<link rel="stylesheet" href="/css/site-nav.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--black:#0D0D0D;--charcoal:#1A1A1A;--cream:#F5F0EB;--white:#FDFCFA;--gold:#C4A265;--gold-dark:#A8894F;--muted:#8A8A8A;--serif:var(--font-display);--sans:'Inter',-apple-system,sans-serif;--transition:cubic-bezier(0.25,0.46,0.45,0.94)}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--charcoal);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.container{max-width:1100px;margin:0 auto;padding:0 2rem}
+.page-hero{padding:160px 0 80px;background:var(--charcoal);text-align:center}
+.page-hero h1{font-family:var(--serif);font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:700;color:#fff;margin:0 auto;max-width:16ch;line-height:1.05}
+.page-hero h1 em{font-style:italic;color:var(--gold)}
+.label{font-size:.65rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:20px;display:flex;align-items:center;gap:12px}
+.label::before{content:'';width:40px;height:1px;background:var(--gold-dark)}
+.section{padding:80px 0}
+.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.copy h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--charcoal);margin-bottom:20px;line-height:1.3}
+.copy h2 em{font-style:italic;color:var(--gold-dark)}
+.copy p{font-size:.92rem;line-height:1.8;color:rgba(26,26,26,0.6);margin-bottom:16px}
+.benefits{list-style:none;margin-top:24px}
+.benefits li{padding:14px 0;border-bottom:1px solid rgba(0,0,0,0.06);font-size:.9rem;color:rgba(26,26,26,0.6);display:flex;align-items:center;gap:12px}
+.benefits li::before{content:'✦';color:var(--gold-dark);font-size:.6rem}
+.form-card{background:var(--charcoal);color:#fff;padding:40px 36px}
+.form-card h2{font-family:var(--serif);font-weight:500;font-size:1.8rem;margin-bottom:8px}
+.form-card .lede{font-size:.9rem;line-height:1.7;color:rgba(255,255,255,0.55);margin-bottom:28px}
+.field{margin-bottom:18px}
+.field label,.choice span{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.field label{display:block;margin-bottom:8px;color:rgba(255,255,255,0.72)}
+.field input[type="text"],.field input[type="email"],.field input[type="tel"]{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,0.2);color:#fff;font:inherit;font-size:.95rem;padding:10px 0;outline:none}
+.field input:focus{border-bottom-color:var(--gold)}
+fieldset{border:0;margin:0 0 18px;padding:0}
+legend{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,0.72);margin-bottom:10px}
+.choices{display:grid;gap:8px}
+.choice{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid rgba(255,255,255,0.12);cursor:pointer}
+.choice:has(input:checked){border-color:var(--gold);color:var(--gold)}
+.choice input{accent-color:var(--gold)}
+.choice span{letter-spacing:.04em;text-transform:none;font-size:.9rem;font-weight:500}
+.hp{position:absolute;left:-9999px;height:0;width:0;overflow:hidden}
+.form-error{color:#f0c7c2;font-size:.85rem;line-height:1.5;margin-bottom:14px}
+.btn{display:inline-block;padding:16px 40px;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;transition:all .4s;border:0;cursor:pointer;font-family:inherit}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn-gold{background:var(--gold);color:var(--charcoal)}
+.btn-gold:hover{background:#d4b87a}
+.thanks{padding:12px 0 8px}
+.thanks h2{font-family:var(--serif);font-size:2rem;font-weight:500;margin-bottom:12px}
+.thanks h2 em{font-style:italic;color:var(--gold)}
+.thanks p{font-size:.95rem;line-height:1.7;color:rgba(255,255,255,0.7)}
+.footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.05);padding:48px 0 24px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-logo{font-size:.9rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:#fff}
+.footer-logo span{color:var(--gold)}
+.footer p{font-size:.75rem;color:var(--muted)}
+.footer-links{display:flex;gap:24px}
+.footer-links a{font-size:.7rem;color:var(--muted);transition:color .3s}
+.footer-links a:hover{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s var(--transition),transform .8s var(--transition)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:768px){
+  .content-grid{grid-template-columns:1fr}
+  .form-card{padding:32px 24px}
+}
+</style>
+</head>
+<body>
+<!-- LINKPRO_NAV_START -->
+<!-- LINK Pro site nav — edit this file, then run: npm run build:nav -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo" aria-label="LINK Pro home">
+      <img
+        src="/assets/brand/link-site-logo-light.svg"
+        alt=""
+        width="158"
+        height="35"
+        class="nav__logo-lockup"
+        decoding="async"
+      />
+    </a>
+    <div class="nav__links">
+      <a href="/about" data-nav-id="about">About</a>
+      <a href="/services" data-nav-id="services">Services</a>
+      <a href="/classes" data-nav-id="classes" aria-current="page">Classes</a>
+      <a href="/peak-athleticism" data-nav-id="peak">Peak</a>
+      <a href="/courses" data-nav-id="courses">Courses</a>
+      <a href="/live-events" data-nav-id="events">Live Events</a>
+      <a href="/blog" data-nav-id="blog">Blog</a>
+      <a href="/reviews" data-nav-id="reviews">Reviews</a>
+      <a href="/#contact" class="nav__cta">Book Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="/about" class="mobile-nav__link" data-nav-id="about">About</a>
+  <a href="/services" class="mobile-nav__link" data-nav-id="services">Services</a>
+  <a href="/classes" class="mobile-nav__link" data-nav-id="classes" aria-current="page">Classes</a>
+  <a href="/peak-athleticism" class="mobile-nav__link" data-nav-id="peak">Peak</a>
+  <a href="/courses" class="mobile-nav__link" data-nav-id="courses">Courses</a>
+  <a href="/live-events" class="mobile-nav__link" data-nav-id="events">Live Events</a>
+  <a href="/blog" class="mobile-nav__link" data-nav-id="blog">Blog</a>
+  <a href="/reviews" class="mobile-nav__link" data-nav-id="reviews">Reviews</a>
+  <a href="/#contact" class="mobile-nav__link">Contact</a>
+  <a href="/#contact" class="mobile-nav__cta">Book a Consultation</a>
+</div>
+<!-- LINKPRO_NAV_END -->
+
+<section class="page-hero">
+  <div class="container">
+    <p class="label" style="justify-content:center;margin-bottom:24px;color:var(--gold)">Small-group training</p>
+    <h1>Early morning small-group training is coming to <em>LINK.</em></h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="content-grid">
+      <div class="copy reveal">
+        <div class="label">The plan</div>
+        <h2>Train with<br><em>Dr. Max Karish</em><br>and <em>Dr. Rex Butler</em></h2>
+        <p>Groups stay small, from 1 to 6 people. Sauna and cold plunge are included in every plan.</p>
+        <ul class="benefits">
+          <li>Led by Dr. Max Karish and Dr. Rex Butler</li>
+          <li>Groups of 1 to 6</li>
+          <li>Sauna and cold plunge included</li>
+          <li>Men's and women's groups</li>
+        </ul>
+      </div>
+
+      <div class="form-card reveal" id="signup">
+        <h2>Join the list</h2>
+        <p class="lede">Tell us who you are and when you would like to train. We will follow up when groups open.</p>
+        <form id="interest-form" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="40">
+          </div>
+          <fieldset>
+            <legend>Men's or women's group</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="group" value="mens" required> <span>Men's group</span></label>
+              <label class="choice"><input type="radio" name="group" value="womens"> <span>Women's group</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Preferred time</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="time" value="7-8am" required> <span>7–8am</span></label>
+              <label class="choice"><input type="radio" name="time" value="8-9am"> <span>8–9am</span></label>
+              <label class="choice"><input type="radio" name="time" value="6-7pm"> <span>6–7pm</span></label>
+            </div>
+          </fieldset>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button id="interest-submit" class="btn btn-gold" type="submit">Join the list</button>
+        </form>
+        <div id="interest-thanks" class="thanks" tabindex="-1" hidden>
+          <h2>You're on the <em>list</em></h2>
+          <p>We received your signup and will be in touch about small-group training.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-inner"><a href="/" class="footer-logo">LINK <span>PRO</span></a><p>&copy; 2026 LINK Pro. All rights reserved.</p><div class="footer-links"><a href="/blog">Blog</a><a href="/rams">Rams</a><a href="/#contact">Contact</a><a href="https://www.instagram.com/linkprosport/" target="_blank">Instagram</a></div></div></div></footer>
+<script>document.querySelectorAll('.reveal').forEach(function(el){new IntersectionObserver(function(e){e.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible')}})},{threshold:.1}).observe(el)});</script>
+<script src="/js/site-nav.js" defer></script>
+<script src="/js/small-group-training.js" defer></script>
+<!-- LINKPRO_ANALYTICS_START -->
+<!-- Vercel Web Analytics for the linkpro project. The script is served at /_vercel/insights/* after Web Analytics is enabled. -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function (event) {
+    try {
+      var url = new URL(event.url);
+      if (!url.searchParams.has('session_id')) return event;
+      url.searchParams.delete('session_id');
+      return Object.assign({}, event, { url: url.toString() });
+    } catch (err) {
+      return event;
+    }
+  });
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- LINKPRO_ANALYTICS_END -->
+</body>
+</html>
