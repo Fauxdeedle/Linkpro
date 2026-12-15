@@ -9,6 +9,7 @@ const webhooksRouter = require('./routes/webhooks');
 const accessRouter = require('./routes/access');
 const coursesRouter = require('./routes/courses');
 const surveyRouter = require('./routes/survey');
+const smallGroupRouter = require('./routes/small-group-training');
 const { isConfigured } = require('../lib/flute');
 const { entitlementStoreMode } = require('../lib/entitlements');
 
@@ -29,6 +30,7 @@ app.use('/api', checkoutRouter);
 app.use('/api/access', accessRouter);
 app.use('/api/courses', coursesRouter);
 app.use('/api/event-survey', surveyRouter);
+app.use('/api/small-group-training', smallGroupRouter);
 
 /** Match Vercel cleanUrls locally (e.g. /about → about.html). */
 function cleanUrls(req, res, next) {
