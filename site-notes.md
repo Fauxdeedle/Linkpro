@@ -528,7 +528,7 @@ Generated pages:
 
 The Baja retreat stays at `/nicolette-david-retreat`. That page is written by hand. The record is archived, so its card is off `/live-events` and off the homepage. The page itself stays up.
 
-Catalog cards link to the event page. Register lives on that page. The list price is what Flute charges. While a sale is on, the catalog and the page header show the percent off, the list price struck through, and the sale price, and Flute charges that sale price. The sale stays on through its end date in Pacific time, then the list price is charged again. A student rate written in the page copy is text only. After payment, Upper Limb, Lower Limb, and Trunk & Pelvis return to their own page. The three-seminar bundle still checks out from the bundle row and returns to `/live-events`.
+Catalog cards link to the event page. Register lives on that page. A card with `catalog.href` opens that partner page instead, and LINK Pro does not take payment for it. The list price is what Flute charges. While a sale is on, the catalog and the page header show the percent off, the list price struck through, and the sale price, and Flute charges that sale price. The sale stays on through its end date in Pacific time, then the list price is charged again. A student rate written in the page copy is text only. After payment, Upper Limb, Lower Limb, and Trunk & Pelvis return to their own page. The three-seminar bundle still checks out from the bundle row and returns to `/live-events`.
 
 ### Admin hub
 
@@ -584,7 +584,7 @@ The retreat record uses `pageMode: "static"`, `listOn: ["events"]`, and `archive
 - `pageMode` — `generated` writes the HTML page. `static` only feeds the catalog.
 - `listOn` — `events`, `home`, or both. `courses` still lists the event on `/live-events`.
 - `sort` — catalog order
-- `catalog` — month, days, title, location, summary, price label, and button text
+- `catalog` — month, days, title, location, summary, price label, and button text. `catalog.href` is an optional `https` URL. Cards open that page in a new tab, and no LINK Pro page is written. Use it with `pageMode: "static"` and leave `price` and `productId` out so checkout stays on the partner site. The homepage button uses the catalog button text.
 - `price` — whole dollars Flute charges. Omit it, and `productId`, when registration is not open.
 - `productId` — Flute checkout id. For a generated event this is the slug once a price is set.
 - `hero`, `details`, `instructor`, `gallery`, `cta` — the page body

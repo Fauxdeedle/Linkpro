@@ -1,0 +1,17 @@
+{
+  "slug": "lumbo-pelvic-femoral-workshop",
+  "status": "upcoming",
+  "pageMode": "static",
+  "listOn": ["events", "home"],
+  "sort": 15,
+  "catalog": {
+    "month": "FEB",
+    "days": "5–7",
+    "title": "The Lumbo-Pelvic-Femoral Complex Workshop",
+    "location": "Seal Beach, CA · Dr. Jason Amstutz + Bryce Turner",
+    "summary": "Friday is anatomy and biomechanics, in person or live online. Saturday and Sunday are assessment, treatment, and clinical application, in person only. Early registration through December 24: full workshop $749 (regularly $799), Friday only $249 (regularly $299).",
+    "priceLabel": "$749",
+    "ctaLabel": "Register on ELDOA USA",
+    "href": "https://eldoausa.com/courses/with-dr-jason-amstutz-and-bryce-turner/"
+  }
+}
