@@ -49,9 +49,19 @@ For a longer page, put the opening copy in `details.intro` and the rest in `deta
 - Delete `content/events/{slug}.json` and run `npm run build:events` to delete a generated page and its card.
 - A `pageMode: "static"` record only feeds the catalog. Deleting it does not delete a hand-built HTML file. The Baja retreat uses this so `nicolette-david-retreat.html` is left alone.
 
+## Catalog-only partner event
+
+Use this when registration stays on another site and LINK Pro should not have a landing page or Flute checkout.
+
+1. Copy the template to `content/events/{slug}.json`.
+2. Set `pageMode` to `static` and `status` to `upcoming`. Leave `price` and `productId` out.
+3. Set `catalog.href` to the partner registration URL. It must be `https`. Cards open that URL in a new tab. The homepage button uses `catalog.ctaLabel`.
+4. Fill only the catalog fields. Leave `hero`, `details`, `instructor`, `gallery`, and `cta` out.
+5. Run `npm run build:events`. No `{slug}.html` file is written.
+
 ## Static exception
 
-Use `pageMode: "static"` only when the page is maintained by hand. The retreat record is `listOn: ["events"]` so it does not appear on the homepage.
+Use `pageMode: "static"` when the page is maintained by hand, or when `catalog.href` points at a partner site. The retreat record is `listOn: ["events"]` so it does not appear on the homepage. A partner workshop can use `listOn: ["events", "home"]`.
 
 ## Checkout
 

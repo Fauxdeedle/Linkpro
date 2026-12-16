@@ -297,6 +297,37 @@ test('catalog cards show a sale and a ranged price label is left alone', () => {
   assert.doesNotMatch(rangedCards, /seminar-price__was/);
 });
 
+test('a partner event card opens the external registration page', () => {
+  const partner = event({
+    slug: 'lumbo-pelvic-femoral-workshop',
+    pageMode: 'static',
+    productId: undefined,
+    price: undefined,
+    sort: 15,
+    catalog: {
+      month: 'FEB',
+      days: '5–7',
+      title: 'The Lumbo-Pelvic-Femoral Complex Workshop',
+      location: 'Seal Beach, CA',
+      summary: 'Early registration through December 24.',
+      priceLabel: '$749',
+      ctaLabel: 'Register on ELDOA USA',
+      href: 'https://eldoausa.com/courses/with-dr-jason-amstutz-and-bryce-turner/',
+    },
+  });
+  const live = renderCatalog([partner], 'events', 'courses');
+  const home = renderCatalog([partner], 'events', 'feature', { limit: 3 });
+  const link = /href="https:\/\/eldoausa\.com\/courses\/with-dr-jason-amstutz-and-bryce-turner\/" class="[^"]+" target="_blank" rel="noopener"/;
+  assert.match(live, /Register on ELDOA USA/);
+  assert.match(live, /\$749/);
+  assert.match(live, link);
+  assert.match(home, link);
+  assert.match(home, /Register on ELDOA USA/);
+  assert.doesNotMatch(live, /\/lumbo-pelvic-femoral-workshop/);
+  assert.doesNotMatch(live, /checkout\.html/);
+  assert.throws(() => renderCatalog([event({ catalog: { ...event().catalog, href: 'javascript:alert(1)' } })], 'events', 'courses'));
+});
+
 test('coming-soon catalog card links the title and does not sell a seat', () => {
   const card = renderCatalog(
     [event({ slug: 'cranial-diaphragm', status: 'coming-soon', productId: undefined, sort: 30 })],
