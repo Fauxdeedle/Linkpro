@@ -202,7 +202,36 @@ body.nav-surface-light .nav.menu-open {
   text-decoration: none;
   text-transform: uppercase;
   cursor: pointer;
-  transition: color 0.3s ease;
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.28s ease, transform 0.28s ease, color 0.3s ease;
+}
+
+.site-menu.is-open .site-menu__parent,
+.site-menu.is-open .site-menu__link {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s var(--nav-ease), transform 0.55s var(--nav-ease), color 0.3s ease;
+}
+
+.site-menu.is-open .site-menu__item:nth-child(1) > .site-menu__parent,
+.site-menu.is-open .site-menu__item:nth-child(1) > .site-menu__link {
+  transition-delay: 0.08s, 0.08s, 0s;
+}
+
+.site-menu.is-open .site-menu__item:nth-child(2) > .site-menu__parent,
+.site-menu.is-open .site-menu__item:nth-child(2) > .site-menu__link {
+  transition-delay: 0.16s, 0.16s, 0s;
+}
+
+.site-menu.is-open .site-menu__item:nth-child(3) > .site-menu__parent,
+.site-menu.is-open .site-menu__item:nth-child(3) > .site-menu__link {
+  transition-delay: 0.24s, 0.24s, 0s;
+}
+
+.site-menu.is-open .site-menu__item:nth-child(4) > .site-menu__parent,
+.site-menu.is-open .site-menu__item:nth-child(4) > .site-menu__link {
+  transition-delay: 0.32s, 0.32s, 0s;
 }
 
 .site-menu.has-selection .site-menu__parent,
@@ -352,7 +381,11 @@ body.nav-surface-light .nav.menu-open {
   .site-menu__sub a,
   .site-menu__parent,
   .site-menu__link,
+  .site-menu.is-open .site-menu__parent,
+  .site-menu.is-open .site-menu__link,
   .site-menu__cta {
     transition: none;
+    opacity: 1;
+    transform: none;
   }
 }
