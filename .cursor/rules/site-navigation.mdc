@@ -17,9 +17,9 @@ The global nav is defined in **one place** and copied into every page by a build
 
 | File | Role |
 |------|------|
-| `components/site-nav.html` | Nav + mobile menu markup (root-relative URLs: `/about`, `/#contact`, etc.) |
-| `css/site-nav.css` | Nav styles (transparent until scroll, mobile overlay) |
-| `js/site-nav.js` | Scroll `.scrolled`, hamburger, smooth in-page anchors |
+| `components/site-nav.html` | Nav bar and slide-in menu markup (root-relative URLs: `/about`, `/#contact`, etc.) |
+| `css/site-nav.css` | Nav styles (transparent until scroll, slide-in panel, submenu motion) |
+| `js/site-nav.js` | Scroll `.scrolled`, menu open/close, submenu drill-in, smooth in-page anchors |
 
 ## After editing the nav
 
@@ -33,5 +33,5 @@ New HTML pages also need Vercel Web Analytics. Run `npm run build:analytics` so 
 
 ## New pages
 
-- Use the homepage nav pattern only (flat links, no dropdowns).
+- Use the shared slide-in menu. Top-level items are About, Courses, Peak, and Blog. About and Courses expand in place; Peak and Blog are links. Add a new destination under an existing group in `components/site-nav.html` instead of a new top-level row.
 - Checkout-style light pages: `body class="nav-surface-light"` for a solid nav bar at the top.

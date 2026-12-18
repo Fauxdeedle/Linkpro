@@ -11,11 +11,11 @@ Every public page uses the **same** top navigation—the same layout and behavio
 ### What visitors see
 
 - **Logo (left):** Triangle icon + “LINK Pro” → home (`/`).
-- **Links (center-right):** About, Services, Classes, Peak, Courses, Blog, Reviews.
-- **Book Now (right):** Gold button → contact / booking section on the home page (`/#contact`).
-- **Phone / small screens:** Hamburger opens a full-screen menu with the same links plus “Book a Consultation.”
+- **Menu (right):** A gold Menu control on every screen size. It opens a panel that slides in from the right. On a phone the panel fills the screen and the logo hides while it is open. Close sits in the same corner, with an icon beside the label.
+- **Menu items:** About and Courses expand in place. About opens Practitioners (`/about`) and Services (`/services`). Courses opens Live Courses (`/live-events`), Video Courses (`/courses`), and Training (`/classes`). Peak (`/peak-athleticism`) and Blog (`/blog`) are direct links. Labels are white, gold on hover or when that item is the open section or the current page, and the other top-level labels fade while one is active.
+- **Book a Consultation:** Gold button at the bottom of the panel → contact / booking on the home page (`/#contact`).
 
-**Not in the main nav (by design):** SomaTherapy, Rams, course sub-sections (Online vs Seminars), and individual blog posts. Those are reached from page content or the footer (e.g. Rams).
+**Not in the main nav (by design):** Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, and individual blog posts. Those are reached from page content or the footer (Reviews is still linked from the Rams footer).
 
 ### Scroll behavior (most pages)
 
@@ -30,8 +30,8 @@ The site is static HTML. Nav markup is maintained in one template and **copied i
 | What you want to change | Edit this file |
 |-------------------------|----------------|
 | Link labels, order, or URLs | `components/site-nav.html` |
-| Colors, spacing, mobile menu look | `css/site-nav.css` |
-| Scroll threshold, hamburger, smooth scroll to `#contact` | `js/site-nav.js` |
+| Colors, spacing, panel and submenu motion | `css/site-nav.css` |
+| Scroll threshold, open/close, submenu drill-in, smooth scroll to `#contact` | `js/site-nav.js` |
 | Which page shows the “current” link highlight | `scripts/build-nav.js` (`activeByFile` map) |
 
 **After any nav change:**

@@ -1499,34 +1499,64 @@ ul { list-style: none; }
         decoding="async"
       />
     </a>
-    <div class="nav__links">
-      <a href="/about" data-nav-id="about">About</a>
-      <a href="/services" data-nav-id="services">Services</a>
-      <a href="/classes" data-nav-id="classes">Classes</a>
-      <a href="/peak-athleticism" data-nav-id="peak">Peak</a>
-      <a href="/courses" data-nav-id="courses">Courses</a>
-      <a href="/live-events" data-nav-id="events">Live Events</a>
-      <a href="/blog" data-nav-id="blog">Blog</a>
-      <a href="/reviews" data-nav-id="reviews">Reviews</a>
-      <a href="/#contact" class="nav__cta">Book Now</a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu" type="button">
-      <span></span><span></span><span></span>
+    <button
+      class="nav__toggle"
+      id="navToggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="siteMenu"
+    >
+      <svg class="nav__toggle-icon nav__toggle-icon--menu" viewBox="0 0 18 14" width="18" height="14" aria-hidden="true">
+        <path d="M0 1h18M0 7h18M0 13h18" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </svg>
+      <svg class="nav__toggle-icon nav__toggle-icon--close" viewBox="0 0 14 14" width="14" height="14" aria-hidden="true">
+        <path d="M1 1l12 12M13 1L1 13" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </svg>
+      <span class="nav__toggle-label">Menu</span>
     </button>
   </div>
 </nav>
 
-<div class="mobile-nav" id="mobileNav" aria-hidden="true">
-  <a href="/about" class="mobile-nav__link" data-nav-id="about">About</a>
-  <a href="/services" class="mobile-nav__link" data-nav-id="services">Services</a>
-  <a href="/classes" class="mobile-nav__link" data-nav-id="classes">Classes</a>
-  <a href="/peak-athleticism" class="mobile-nav__link" data-nav-id="peak">Peak</a>
-  <a href="/courses" class="mobile-nav__link" data-nav-id="courses">Courses</a>
-  <a href="/live-events" class="mobile-nav__link" data-nav-id="events">Live Events</a>
-  <a href="/blog" class="mobile-nav__link" data-nav-id="blog">Blog</a>
-  <a href="/reviews" class="mobile-nav__link" data-nav-id="reviews">Reviews</a>
-  <a href="/#contact" class="mobile-nav__link">Contact</a>
-  <a href="/#contact" class="mobile-nav__cta">Book a Consultation</a>
+<div class="site-menu" id="siteMenu" aria-hidden="true">
+  <button class="site-menu__scrim" type="button" tabindex="-1" aria-hidden="true"></button>
+  <div class="site-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <ul class="site-menu__list">
+      <li class="site-menu__item" data-menu-group="about">
+        <button class="site-menu__parent" type="button" aria-expanded="false" aria-controls="menu-about">
+          About
+        </button>
+        <div class="site-menu__sub" id="menu-about">
+          <div class="site-menu__sub-clip">
+            <ul class="site-menu__sub-list">
+              <li><a href="/about" data-nav-id="about">Practitioners</a></li>
+              <li><a href="/services" data-nav-id="services">Services</a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="site-menu__item" data-menu-group="courses">
+        <button class="site-menu__parent" type="button" aria-expanded="false" aria-controls="menu-courses">
+          Courses
+        </button>
+        <div class="site-menu__sub" id="menu-courses">
+          <div class="site-menu__sub-clip">
+            <ul class="site-menu__sub-list">
+              <li><a href="/live-events" data-nav-id="events">Live Courses</a></li>
+              <li><a href="/courses" data-nav-id="courses">Video Courses</a></li>
+              <li><a href="/classes" data-nav-id="classes">Training</a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="site-menu__item">
+        <a class="site-menu__link" href="/peak-athleticism" data-nav-id="peak">Peak</a>
+      </li>
+      <li class="site-menu__item">
+        <a class="site-menu__link" href="/blog" data-nav-id="blog">Blog</a>
+      </li>
+    </ul>
+    <a href="/#contact" class="site-menu__cta">Book a Consultation <span aria-hidden="true">→</span></a>
+  </div>
 </div>
 <!-- LINKPRO_NAV_END -->
 
