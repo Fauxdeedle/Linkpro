@@ -1,20 +1,21 @@
 # LINK Pro site navigation map
 
-All public pages use the **same global nav** (from `components/site-nav.html`): About, Services, Classes, Peak, Courses, Live Events, Blog, Reviews, and Book Now → `/#contact`. Rams is linked from footers, not the main nav.
+All public pages use the **same global nav** (from `components/site-nav.html`): a Menu control opens a slide-in panel. About expands to Practitioners (`/about`) and Services (`/services`). Courses expands to Live Courses (`/live-events`), Video Courses (`/courses`), and Training (`/classes`). Peak and Blog are direct links. Book a Consultation → `/#contact`. Reviews and Rams are not in the menu. Rams links to Reviews from its footer.
 
 ```mermaid
 flowchart TB
-  subgraph globalNav [Global nav on every page]
+  subgraph globalNav [Slide-in menu on every page]
     NAV["Logo → /"]
-    NAV --> ABOUT["/about"]
-    NAV --> SERVICES["/services"]
-    NAV --> CLASSES["/classes"]
-    NAV --> PEAK["/peak-athleticism"]
-    NAV --> COURSES["/courses"]
-    NAV --> EVENTS["/live-events"]
-    NAV --> BLOG["/blog"]
-    NAV --> REVIEWS["/reviews"]
-    NAV --> BOOK["/#contact"]
+    NAV --> ABOUT["About"]
+    ABOUT --> PRACT["Practitioners /about"]
+    ABOUT --> SERVICES["Services /services"]
+    NAV --> COURSES["Courses"]
+    COURSES --> EVENTS["Live Courses /live-events"]
+    COURSES --> VIDEO["Video Courses /courses"]
+    COURSES --> TRAIN["Training /classes"]
+    NAV --> PEAK["Peak /peak-athleticism"]
+    NAV --> BLOG["Blog /blog"]
+    NAV --> BOOK["Book a Consultation /#contact"]
   end
 
   subgraph pages [HTML pages]
