@@ -28,4 +28,4 @@ Why the shoulder assessment starts at the pelvis
 
 Do not write: Unlock your potential. Don't miss out. Begin your wellness journey. Ready to take the leap.
 
-Those lines exist on the live site. They are legacy. See [legacy-site.md](legacy-site.md).
+Those lines are legacy. Do not put them back on the site. See [legacy-site.md](legacy-site.md).

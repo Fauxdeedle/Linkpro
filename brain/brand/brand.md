@@ -1,6 +1,6 @@
 # Brand
 
-Visual system for LINK Pro pages, assets, and print-adjacent materials. Use these values for new work. Live pages still contain older gold values. Those are listed as current implementation, not as the target.
+Visual system for LINK Pro pages, assets, and print-adjacent materials. Use these values for new work. Live LINK Pro pages now use canonical gold `#D09750`. Hover golds and press lockups are listed separately.
 
 ## Folder guide
 
@@ -51,6 +51,6 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 
 Digital is documented from the live site and `assets/brand/`. No separate print spec, stationery kit, or signage file exists in this repo. For press downloads, use the SVGs in `assets/brand/` and keep `media-kit.html` in sync. See `.cursor/rules/media-kit-sync.mdc`.
 
-## Implementation lag
+## Implementation notes
 
-Most `:root` blocks still set `--gold: #C4A265`. Nav CSS still sets `--nav-gold: #c4a265`. New pages and assets should use `#D09750`. Recoloring the live site is a separate change and must include the media kit swatches.
+Live LINK Pro pages and the media kit swatch now use `#D09750`. Hover and pressed golds are still the previous pair, `#D4B87A` and `#A8894F`, until they are redefined against `#D09750`. Press SVGs still use `#B8956A`.

@@ -12,7 +12,7 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --charcoal:#1a1a1a;--charcoal-light:#222;--cream:#f5f0eb;--gold:#c4a265;
+  --charcoal:#1a1a1a;--charcoal-light:#222;--cream:#f5f0eb;--gold:#d09750;
   --gold-dark:#a8894f;--white:#fff;--muted:#8a8a8a;
   --line:rgba(255,255,255,.15);--transition:cubic-bezier(.25,.46,.45,.94)
 }
@@ -23,7 +23,7 @@ body{
 }
 body::before{
   content:"";position:fixed;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse 70% 42% at 50% 0%,rgba(196,162,101,.08),transparent 62%)
+  background:radial-gradient(ellipse 70% 42% at 50% 0%,rgba(208,151,80,.08),transparent 62%)
 }
 a{color:inherit;text-decoration:none}
 .survey{position:relative;width:min(820px,100%);margin:0 auto;padding:36px clamp(24px,5vw,80px) 88px}
@@ -69,7 +69,7 @@ input[type="text"],input[type="email"],textarea{
   outline:none;transition:border-color .3s ease,background .3s ease
 }
 textarea{min-height:140px;resize:vertical;line-height:1.6}
-input:focus,textarea:focus{border-color:var(--gold);background:rgba(196,162,101,.04)}
+input:focus,textarea:focus{border-color:var(--gold);background:rgba(208,151,80,.04)}
 .checks{display:grid;gap:12px;margin-top:16px}
 .check{
   display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.82);
@@ -89,7 +89,7 @@ input:focus,textarea:focus{border-color:var(--gold);background:rgba(196,162,101,
   font-size:.64rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase
 }
 .choice:has(input:focus-visible){outline:1px solid var(--gold);outline-offset:3px}
-.choice:has(input:checked){border-color:var(--gold);background:rgba(196,162,101,.12);color:var(--gold)}
+.choice:has(input:checked){border-color:var(--gold);background:rgba(208,151,80,.12);color:var(--gold)}
 .written{display:grid;gap:12px}
 .form-error{color:#f0c2bc;font-weight:500}
 button[type="submit"]{

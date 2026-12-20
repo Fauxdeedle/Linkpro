@@ -19,7 +19,7 @@ function event(overrides) {
       location: 'Newport Beach, CA',
       summary: 'Treat the upper limb as an integrated fascial system.',
       priceLabel: '$1,500',
-      ctaLabel: 'View training — Register',
+      ctaLabel: 'View training, Register',
     },
     hero: {
       eyebrow: 'In-person seminar',
@@ -30,7 +30,7 @@ function event(overrides) {
     details: { intro: 'Hands-on lab.' },
     instructor: { name: 'Dr. Jason Amstutz', bio: 'Pelvis-first methodology.' },
     gallery: [],
-    cta: { title: 'Register for this training', body: 'Secure checkout.', buttonText: 'Register — $1,500' },
+    cta: { title: 'Register for this training', body: 'Secure checkout.', buttonText: 'Register, $1,500' },
     ...overrides,
   };
 }
@@ -152,11 +152,11 @@ test('homepage feature row shows the first three live events', () => {
     catalog: {
       month: 'NOV',
       days: '11–15',
-      title: 'Live By The Sun, Love By The Moon — Hatha Yoga Retreat',
+      title: 'Live By The Sun, Love By The Moon, Hatha Yoga Retreat',
       location: 'El Pescadero, Baja · with Nicolette David',
       summary: 'Five days at Soluna Estate.',
       priceLabel: 'From $1,350',
-      ctaLabel: 'View retreat — Register',
+      ctaLabel: 'View retreat, Register',
     },
   });
   const cranial = event({
@@ -233,8 +233,8 @@ test('an active sale shows the percent, struck price, and sale price', () => {
   assert.match(html, /event-hero__amounts"><s class="event-hero__was">\$1,500<\/s>/);
   assert.match(html, /event-hero__now">\$1,200</);
   assert.match(html, /data-sale-ends="2099-01-01"/);
-  assert.match(html, /Register — \$1,200/);
-  assert.match(html, /data-sale-list="Register — \$1,500"/);
+  assert.match(html, /Register, \$1,200/);
+  assert.match(html, /data-sale-list="Register, \$1,500"/);
   assert.match(html, /src="\/js\/event-sale.js"/);
   assert.match(html, /Hands-on lab\./);
 });
@@ -256,7 +256,7 @@ test('an expired sale renders the list price', () => {
   assert.doesNotMatch(html, /20% off/);
   assert.doesNotMatch(html, /sale-banner/);
   assert.doesNotMatch(html, /event-hero__was/);
-  assert.match(html, /Register — \$1,500/);
+  assert.match(html, /Register, \$1,500/);
 });
 
 test('catalog cards show a sale and a ranged price label is left alone', () => {
@@ -288,7 +288,7 @@ test('catalog cards show a sale and a ranged price label is left alone', () => {
       days: '11–15',
       title: 'Retreat',
       priceLabel: 'From $1,350',
-      ctaLabel: 'View retreat — Register',
+      ctaLabel: 'View retreat, Register',
     },
   });
   const rangedCards = renderCatalog([ranged], 'events', 'courses');
