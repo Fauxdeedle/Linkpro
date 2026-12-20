@@ -1,0 +1,16 @@
+---
+description: Load the LINK Pro company brain before brand, copy, people, customer, or service work
+alwaysApply: true
+---
+
+# Company brain
+
+Read `brain/brain.md` and the matching folder index before work that touches brand, copy, people, customers, or services.
+
+- Design and assets: `brain/brand/brand.md`
+- Copy: `brain/voice/voice.md`
+- Company facts: `brain/about/about.md`
+- Audiences and proof: `brain/customers/customers.md`
+- Offerings: `brain/services/services.md`
+
+Keep brain files in sync when canonical facts change. Do not invent unresolved or placeholder facts.
