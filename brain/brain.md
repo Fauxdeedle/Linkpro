@@ -35,7 +35,7 @@ This brain is the source of truth for brand, voice, company, customers, and serv
 ## Unresolved
 
 - Three-seminar bundle price and the `$4,500` comparison. See [services/current.md](services/current.md).
-- Live CSS still uses `#C4A265` for gold on most pages. New work uses `#D09750`. Existing pages have not been recolored yet.
+- Hover and pressed golds have not been redefined against `#D09750`. Keep existing hover behavior until those values are set.
 - Press SVGs `link-pro-mark.svg`, `link-pro-lockup-dark.svg`, and `link-pro-lockup-light.svg` still use `#B8956A`.
 
 ## Related repo docs

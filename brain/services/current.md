@@ -26,7 +26,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Event | Where | Price | Notes |
 |-------|--------|-------|--------|
 | Lumbo-Pelvic-Femoral Complex Workshop | Seal Beach, Feb 5 to 7. Register on ELDOA USA | Early $749, regular $799. Friday only early $249, regular $299 | Partner checkout. LINK Pro does not take payment. Faculty: Dr. Jason Amstutz and Bryce Turner |
-| Fascia Normalization and 2TLS: Trunk and Pelvis | Costa Mesa, Dec 4 to 6 | **$1,500** canonical | Live catalog currently shows $1,600. Do not treat $1,600 as canonical |
+| Fascia Normalization and 2TLS: Trunk and Pelvis | Costa Mesa, Dec 4 to 6 | **$1,500** | Catalog, seminar page, and checkout |
 | Three-seminar bundle | `/live-events` | **Unresolved** | Page shows was $4,500, now $3,750. Upper and Lower Limb seminars are archived off the catalog. Do not publish a new bundle claim until the price is confirmed |
 
 ## Training and programs

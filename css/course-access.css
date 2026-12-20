@@ -27,9 +27,9 @@
 
 .secondary-button:hover,
 .secondary-button[aria-expanded="true"] {
-  border-color: var(--gold, #c4a265);
-  background: rgba(196, 162, 101, 0.12);
-  color: var(--gold, #c4a265);
+  border-color: var(--gold, #d09750);
+  background: rgba(208, 151, 80, 0.12);
+  color: var(--gold, #d09750);
 }
 
 .secondary-button[hidden] {
@@ -128,7 +128,7 @@
 }
 
 .course-paywall__row button:hover {
-  background: var(--gold, #c4a265);
+  background: var(--gold, #d09750);
   color: var(--charcoal, #1a1a1a);
 }
 
