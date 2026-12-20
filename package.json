@@ -10,6 +10,7 @@
     "build:nav": "node scripts/build-nav.js",
     "build:analytics": "node scripts/build-analytics.js",
     "build:events": "node scripts/build-events.js",
+    "build:brain-pack": "node scripts/build-brain-pack.js",
     "test": "node --test && node scripts/test-paywall.js",
     "test:paywall": "node scripts/test-paywall.js"
   },
