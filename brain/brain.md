@@ -46,3 +46,4 @@ These stay in place for implementation. The brain points to them and does not re
 - `media-kit.html`: public press kit
 - `.cursor/skills/`: course, event, sales-page, and access workflows
 - `.cursor/rules/`: nav, media-kit sync, purchase sheet
+- `portable/link-pro-brain/`: snapshot pack for teammates and non-Cursor tools. Rebuild with `npm run build:brain-pack` after brain changes.
