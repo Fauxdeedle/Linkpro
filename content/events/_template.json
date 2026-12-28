@@ -12,11 +12,11 @@
     "location": "City, Region",
     "summary": "One or two sentences for the live events and homepage cards.",
     "priceLabel": "$1,500",
-    "ctaLabel": "View training — Register"
+    "ctaLabel": "View training, Register"
   },
   "productId": "",
   "meta": {
-    "title": "Training title — LINK Pro",
+    "title": "Training title, LINK Pro",
     "description": "One or two sentences for search results."
   },
   "hero": {
@@ -48,6 +48,6 @@
   "cta": {
     "title": "Register for this training",
     "body": "Who it is for and how to register.",
-    "buttonText": "Register — $1,500"
+    "buttonText": "Register, $1,500"
   }
 }

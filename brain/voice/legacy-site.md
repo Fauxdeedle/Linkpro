@@ -1,24 +1,24 @@
 # Legacy site copy
 
-These lines are live today. Do not reuse them in new copy. New work follows [voice.md](voice.md).
+These lines were live before the brain alignment. Do not reuse them in new copy. New work follows [voice.md](voice.md).
 
-## Patterns to retire
+## Patterns retired from core LINK Pro pages
 
-- Em dashes throughout blog posts, services, and titles
+- Em dashes in core marketing copy, titles, and generated event CTAs. Published testimonials stay verbatim, including any em dashes in the original quote.
 - Wellness and journey language: "wellness journey", "Ready to Begin Your Journey?", "Ready to Take the Leap?", "unlock their full potential", "unlock your body's potential"
 - Homepage hero: "Unparalleled Precision" and "world's most demanding athletes" are current brand lines. Keep them on the homepage until a rewrite is approved. Do not clone that register onto new pages.
-- Exclamation points in reviews and Peak JSON
+- Exclamation points in Peak JSON body copy. Published reviews may still contain them.
 - Classes page: "holistic health practices"
 - Services CTA: "Let's unlock your body's potential together."
 
-## Care-model lines that are too broad
+## Care model
 
-Homepage and blog currently say Dr. Amstutz conducts every session and does not delegate care. Canonical model: he personally delivers clinical treatment. Max Karish leads ELDOA. Nicolette David leads yoga and somatics. See [../about/about.md](../about/about.md).
+Dr. Amstutz personally delivers clinical treatment. Max Karish leads ELDOA. Nicolette David leads yoga and somatics. Do not write that he conducts every session in the building. See [../about/about.md](../about/about.md).
 
 ## Credentials
 
-About and the media kit currently print `CCSP*`. Canonical form is `CCSP` with no asterisk.
+Canonical form is `DC, CCSP, RTP, CSCS` with no asterisk.
 
-## Prices on the live Trunk page
+## Trunk tuition
 
-Catalog and register button currently show `$1,600`. Canonical tuition is `$1,500`. Do not copy `$1,600` into new materials.
+Canonical tuition is `$1,500`. Catalog, seminar page, and checkout use that amount.

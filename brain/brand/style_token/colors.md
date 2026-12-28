@@ -26,11 +26,11 @@ Homepage also uses near-black `#0A0A0A` behind the hero.
 |--------|-----|--------|
 | Nav lockup `link-site-logo-light.svg` | `#D09750` | Canonical |
 | Favicon and about diagram `link-pro-logo.svg` | `#D09750` | Matches canonical |
-| Most page CSS `--gold` | `#C4A265` | Legacy live UI |
-| Media kit swatch | `#C4A265` | Legacy until media kit is updated |
+| Most page CSS `--gold` | `#D09750` | Live LINK Pro UI |
+| Media kit swatch | `#D09750` | Matches canonical |
 | Press mark and lockups | `#B8956A` | Asset-specific, not canonical |
-| Legacy CSS gold light | `#D4B87A` | Paired with `#C4A265` |
-| Legacy CSS gold dark | `#A8894F` | Paired with `#C4A265` |
+| CSS gold light, hover | `#D4B87A` | Existing hover, not yet redefined against `#D09750` |
+| CSS gold dark, hover | `#A8894F` | Existing hover, not yet redefined against `#D09750` |
 
 Do not recolor official lockups except as part of a logo update. Do not stretch or restyle the gold.
 

@@ -154,7 +154,7 @@ test('create, update, and archive a live event keep the page and checkout price 
   assert.equal(renamed.body, undefined);
   assert.equal(eventProduct('coastal-intensive', loadEvents(root)).amount, 1400);
   const updatedHtml = fs.readFileSync(path.join(root, 'coastal-intensive.html'), 'utf8');
-  assert.match(updatedHtml, /Register — \$1,400/);
+  assert.match(updatedHtml, /Register, \$1,400/);
   assert.match(updatedHtml, /Day one/);
   assert.match(updatedHtml, /\/images\/a\.webp/);
 
@@ -247,7 +247,7 @@ test('generated event checkout comes from the event file and leaves the bundle a
     getProduct('seminar-trunk-pelvis').name,
     'Fascia Normalization and 2TLS: Trunk and Pelvis'
   );
-  assert.equal(getProduct('seminar-trunk-pelvis').amount, 1425);
+  assert.equal(getProduct('seminar-trunk-pelvis').amount, 1500);
   assert.equal(getProduct('seminar-trunk-pelvis').successUrl, '/seminar-trunk-pelvis.html');
   assert.equal(
     products['seminar-trunk-pelvis'].name,
@@ -556,15 +556,15 @@ test('a sale keeps the list price and charges the rounded sale price', async () 
   assert.equal(saved.price, 1500);
   assert.deepEqual(saved.sale, { percent: 20, endsOn: '2099-06-01' });
   assert.equal(saved.catalog.priceLabel, '$1,500');
-  assert.equal(saved.cta.buttonText, 'Register — $1,500');
+  assert.equal(saved.cta.buttonText, 'Register, $1,500');
   assert.equal(eventProduct('harbor-lab', loadEvents(root)).amount, 1200);
 
   const html = fs.readFileSync(path.join(root, 'harbor-lab.html'), 'utf8');
   assert.match(html, /20% off/);
   assert.match(html, /<s class="event-hero__was">\$1,500<\/s>/);
   assert.match(html, /event-hero__now">\$1,200</);
-  assert.match(html, /Register — \$1,200/);
-  assert.match(html, /data-sale-list="Register — \$1,500"/);
+  assert.match(html, /Register, \$1,200/);
+  assert.match(html, /data-sale-list="Register, \$1,500"/);
   assert.match(html, /Student rate \$900/);
 
   const liveEvents = fs.readFileSync(path.join(root, 'live-events.html'), 'utf8');
@@ -621,7 +621,7 @@ test('an expired sale is off in the hub and charges the list price', async () =>
   assert.equal(eventProduct('harbor-lab', loadEvents(root)).amount, 1500);
   const html = fs.readFileSync(path.join(root, 'harbor-lab.html'), 'utf8');
   assert.doesNotMatch(html, /15% off/);
-  assert.match(html, /Register — \$1,500/);
+  assert.match(html, /Register, \$1,500/);
 });
 
 test('sale percent and end date are validated before a price change is stored', async () => {

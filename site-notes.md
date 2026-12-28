@@ -495,7 +495,7 @@ Set `SURVEY_NOTIFY_EMAIL` in Vercel (and in local `.env` when testing). The exam
 
 ## Small-group training
 
-Public interest page for early morning small-group training with Dr. Max Karish and Dr. Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The page is linked from the bottom of `/classes`. It is not a separate item in the top nav.
+Public interest page for early morning small-group training with Max Karish and Dr. Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The page is linked from the bottom of `/classes`. It is not a separate item in the top nav.
 
 - **URL:** `/small-group-training` (`small-group-training.html`)
 - **Local:** `http://localhost:8080/small-group-training`
@@ -532,7 +532,7 @@ Catalog cards link to the event page. Register lives on that page. A card with `
 
 ### Admin hub
 
-`/admin` is a private page for adding and changing live events. It is not in the public nav. The page uses the homepage colors: charcoal `#1A1A1A`, cream `#F5F0EB`, gold `#C4A265`, Bebas Neue titles, and Inter body text. Gold buttons are the primary actions.
+`/admin` is a private page for adding and changing live events. It is not in the public nav. The page uses the homepage colors: charcoal `#1A1A1A`, cream `#F5F0EB`, gold `#D09750`, Bebas Neue titles, and Inter body text. Gold buttons are the primary actions.
 
 The page is a section shell. Live Events and Archive Events sit beside each other. Later tools can be added the same way.
 

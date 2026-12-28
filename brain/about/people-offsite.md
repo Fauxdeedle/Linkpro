@@ -6,7 +6,7 @@ Keep important people here even when they should not appear on About or the medi
 
 - Doctor in the same building as LINK Pro
 - Not necessarily part of the LINK Pro practice
-- Named on the public small-group training page and the classes card with Dr. Max Karish
+- Named on the public small-group training page and the classes card with Max Karish
 - Do not add him to About, leadership, or the media kit unless that decision changes
 - No credentials or bio are recorded here yet
 

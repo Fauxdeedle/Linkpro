@@ -4,7 +4,7 @@
   --charcoal: #1a1a1a;
   --cream: #f5f0eb;
   --cream-dark: #ede7e0;
-  --gold: #c4a265;
+  --gold: #d09750;
   --gold-dark: #a8894f;
   --white: #fff;
   --muted: #8a8a8a;
@@ -62,7 +62,7 @@ img { display: block; max-width: 100%; height: auto; }
   text-align: center;
   padding: 168px var(--side) 72px;
   background:
-    radial-gradient(ellipse 70% 55% at 50% 20%, rgba(196, 162, 101, 0.14), transparent 58%),
+    radial-gradient(ellipse 70% 55% at 50% 20%, rgba(208, 151, 80, 0.14), transparent 58%),
     var(--charcoal);
 }
 
