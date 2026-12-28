@@ -452,7 +452,7 @@ Courses: Live Courses `/live-events`, Video Courses `/courses`, Training `/class
 Peak `/peak-athleticism`. Blog `/blog`.
 CTA: Book a Consultation `/#contact`.
 
-Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, blog posts.
+Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, blog posts. Small-group training lives on `/classes`.
 
 ---
 
@@ -845,7 +845,7 @@ Short press bio on the media kit:
 - Credentials: California Certified Massage Therapist, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner. Media kit short form: CMT, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner.
 - Portrait: `/images/max.jpg`
 - Background: Los Angeles, gymnastics, martial arts, running, skateboarding. Came to ELDOA after chronic issues. Draws on Guy Voyer and Paul Chek.
-- Small-group training page currently titles him Dr. Max Karish. About and classes use Max Karish. Prefer the About form unless a credential is confirmed.
+- Classes and About use Max Karish, without "Dr."
 
 ## Nicolette David
 
@@ -876,7 +876,7 @@ Keep important people here even when they should not appear on About or the medi
 
 - Doctor in the same building as LINK Pro
 - Not necessarily part of the LINK Pro practice
-- Named on the public small-group training page and the classes card with Dr. Max Karish
+- Named on `/classes` with Max Karish as a small-group training instructor
 - Do not add him to About, leadership, or the media kit unless that decision changes
 - No credentials or bio are recorded here yet
 
@@ -945,7 +945,7 @@ Known public surfaces that behave like campaigns:
 - Sample Sharks pitch
 - Rams coaching microsite
 - Peak Athleticism landing page
-- Small-group training interest list
+- ELDOA Tuesday class sign-up on the homepage and `/classes`
 
 Update this section when real campaigns are running.
 
@@ -1069,10 +1069,12 @@ Primary clinical CTA: Book a Consultation.
 
 See [services.md](services.md). No public price list for consults or treatment sessions.
 
-ELDOA group classes, homepage schedule:
+ELDOA group class, homepage and `/classes`:
 
-- Monday, Wednesday, Friday: 6:00 AM to 7:00 AM
-- Saturday: 8:00 AM to 9:00 AM
+- Tuesday: 9:00 AM
+- Price: `$30` per class. Product id `eldoa-class`. Override with `FLUTE_AMOUNT_ELDOA_CLASS`.
+- Sign-up is paid and date-specific, from the homepage `#eldoa` form and `/classes#signup`.
+- Small-group training is the same Tuesday class: Max Karish and Dr. Rex Butler, groups of 1 to 6, sauna and cold plunge included.
 
 Instructor: Max Karish. Page: `/classes`.
 
@@ -1099,7 +1101,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Offering | URL | Status |
 |----------|-----|--------|
 | Peak Athleticism | `/peak-athleticism` | Public sub-brand. No public price. CTA to consult |
-| Small-group training | `/small-group-training` | Interest form. Groups of 1 to 6. Sauna and cold plunge. Times 7 to 8am, 8 to 9am, 6 to 7pm. Classes card still says coming soon |
+| Small-group training | `/classes#signup` | Combined with the Tuesday 9:00 AM ELDOA class. `/small-group-training` redirects to `/classes`. |
 | SomaTherapy explainer | `/somatherapy` | Public, not in main nav |
 
 ## Checkout ids
@@ -1139,7 +1141,7 @@ Not approved launches. Capture ideas here so they are not mistaken for live serv
 
 ## Already half-public
 
-- Small-group training: interest page exists, classes card still says coming soon
+- Small-group training is live as the Tuesday 9:00 AM class on `/classes`.
 - Cranial Diaphragm: page exists, registration was not open, now archived
 - Pelvis 3.0 price: live at $150, catalog comment still calls the amount a placeholder
 
@@ -1156,7 +1158,7 @@ From `TODO.md`:
 
 - Three-seminar bundle price and whether the bundle still makes sense while Upper and Lower Limb are archived
 - Whether `/somatherapy` should be linked from Services or About
-- Whether small-group training should list Dr. Rex Butler on a public page, given he is not necessarily part of the practice
+- Dr. Rex Butler is named on `/classes` as a small-group instructor. He is still not listed as practice staff.
 
 Add new service ideas below this line. Mark each as idea, not live.
 

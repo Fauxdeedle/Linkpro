@@ -27,6 +27,7 @@ the Flute dashboard.
 | Retreat — shared bunk | $1,350 | `retreat-shared-bunk` | `/nicolette-david-retreat.html` |
 | Retreat — one-person king | $2,350 | `retreat-king-single` | `/nicolette-david-retreat.html` |
 | Retreat — two-person king | $3,150 | `retreat-king-double` | `/nicolette-david-retreat.html` |
+| ELDOA Group Class | $30 | `eldoa-class` | `/classes` |
 
 Seminar catalog cards link to the training page. The full list is `/live-events`. The homepage shows the first three of those events. The Register button on a generated page carries `data-flute-product`. The Lower Limb Injury Prevention card on `courses.html` is not using `data-flute-product` right now. It opens `/llip-course.html` directly so the lessons can be reviewed. Pelvis 3.0 (`/pelvis-3-course.html`) is also open and is not in this catalog yet.
 
@@ -65,12 +66,14 @@ Copy `.env.example` to `.env`:
 | `FLUTE_CLIENT_ID` | Merchant API client ID |
 | `FLUTE_CLIENT_SECRET` | Merchant API client secret |
 | `FLUTE_ENVIRONMENT` | `sandbox` or `production` |
+| `FLUTE_AMOUNT_ELDOA_CLASS` | Optional whole-dollar override for the Tuesday class. Default `30` |
 | `FLUTE_WEBHOOK_SECRET` | HMAC secret from webhook endpoint setup |
 | `BASE_URL` | Optional public site URL override; Vercel's deployment URL is used automatically when unset |
 | `GOOGLE_SHEETS_SPREADSHEET_ID` | Purchase sheet id from the sheet URL |
 | `GOOGLE_SERVICE_ACCOUNT_EMAIL` | Service account that can edit the sheet |
 | `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY` | PEM private key. Escaped `\n` sequences are accepted |
 | `GOOGLE_SHEETS_TAB` | Optional tab name. Defaults to `Purchases` |
+| `ELDOA_ROSTER_SHEET_TAB` | Optional class roster tab. Defaults to `ELDOA Class Roster` |
 | `ADMIN_HUB_PASSWORD` | Password for `/admin`. Unset means the page loads and every admin action fails |
 | `ADMIN_GITHUB_TOKEN` | GitHub token used when `/admin` commits event files on Vercel |
 | `ADMIN_GITHUB_REPO` | `owner/name` repository those commits update |
@@ -111,6 +114,14 @@ Share the spreadsheet with `GOOGLE_SERVICE_ACCOUNT_EMAIL` as Editor. The tab (`P
 
 `Timestamp | Email | Product | Product ID | Amount | Session ID`
 
+An ELDOA class payment writes the same columns. The Product cell includes the booked Tuesday, for example `ELDOA Group Class, 2027-01-05 9:00 AM`. Product ID stays `eldoa-class`.
+
+Paid class sign-ups are also upserted to a separate `ELDOA Class Roster` tab, keyed by Session ID:
+
+`Timestamp | Class date | Email | Name | Phone | Session ID`
+
+Create that tab before the first live class payment, or let the first recorded payment create it. Share the spreadsheet with the service account as Editor. A roster write failure is retried by the webhook and does not block the buyer's confirmation.
+
 The success page writes the same row when the buyer returns. A sheet or hub-log error there does not block course access. Either error on the webhook returns 500 so Flute retries.
 
 `scripts/grant-access.js` writes the same columns for a comped online course. The Session ID is `manual:{email}:{courseId}`, and Amount is blank. A repeat of that grant updates the row.
@@ -122,9 +133,9 @@ A new live-event row also emails `EVENT_NOTIFY_EMAIL`, or `SURVEY_NOTIFY_EMAIL` 
 | Method | Path | Description |
 | --- | --- | --- |
 | `POST` | `/api/access/continue` | Body: `{ "email": "...", "courseId": "pelvis-1" }` → `{ "action": "login" }` or `{ "action": "pay", "checkoutUrl": "..." }` |
-| `POST` | `/api/create-checkout-session` | Body: `{ "productId": "pelvis-1", "customerEmail": "..." }` → `{ "sessionId": "...", "checkoutUrl": "https://public.flute.com/checkout/...", "productName": "..." }`. Refuses an online course the email already has. |
+| `POST` | `/api/create-checkout-session` | Body: `{ "productId": "pelvis-1", "customerEmail": "..." }` → `{ "sessionId": "...", "checkoutUrl": "https://public.flute.com/checkout/...", "productName": "..." }`. Refuses an online course the email already has. `eldoa-class` also requires `classDate` and accepts optional `name` and `phone`. |
 | `GET` | `/api/checkout-session/:sessionId` | Verify payment status after redirect |
-| `GET` | `/api/flute-config` | Returns `{ "configured": true }` when credentials are set |
+| `GET` | `/api/flute-config` | Returns `{ "configured": true, "eldoaClass": { "amount": 30, "dates": [...] } }` when credentials are set. The class price and Tuesday list are included even when checkout is not configured. |
 | `POST` | `/api/webhooks/flute` | Flute webhook receiver (HMAC verified) |
 | `GET` | `/api/admin/session` | Admin hub session. `503` when `ADMIN_HUB_PASSWORD` is unset |
 | `POST` | `/api/admin/session` | Body: `{ "password": "..." }` sets the admin cookie |
@@ -143,6 +154,12 @@ online course
   → otherwise POST /api/access/continue with the email
   → email has this course: one-time link, then /access-link-sent
   → email does not: Flute checkoutUrl
+
+ELDOA class
+  → homepage #eldoa or /classes#signup
+  → POST /api/create-checkout-session with productId, email, classDate, and optional name and phone
+  → Flute checkoutUrl
+  → /checkout-success confirms the booked Tuesday
 
 seminar or retreat
   → checkout.html?product=...

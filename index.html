@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/css/site-fonts.css">
 <link rel="stylesheet" href="/css/site-nav.css">
+<link rel="stylesheet" href="/css/eldoa-class.css">
 <style>
 /* ═══════════════════════════════════════════════
    RESET & BASE
@@ -2434,7 +2435,7 @@ ul { list-style: none; }
         </div>
         <h3 class="service-card__title">ELDOA Method</h3>
         <p class="service-card__text">Proprietary postural exercises that create space between joints, decompress the spine, and enhance tissue quality.</p>
-        <span class="service-card__link">Learn More <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <a class="service-card__link" href="#eldoa">Learn More <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
       <div class="service-card reveal reveal-delay-3">
         <div class="service-card__icon">
@@ -2442,7 +2443,7 @@ ul { list-style: none; }
         </div>
         <h3 class="service-card__title">Myofascial Stretching</h3>
         <p class="service-card__text">Targeted fascial release techniques that restore fluidity, reduce restriction, and amplify range of motion.</p>
-        <span class="service-card__link">Learn More <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <a class="service-card__link" href="#eldoa">Learn More <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
   </div>
@@ -2591,25 +2592,43 @@ ul { list-style: none; }
         <p class="eldoa__text">
           Our group classes combine ELDOA with myofascial stretching techniques to restore fascial fluidity and enhance overall tissue quality. Suitable for all levels, from elite athletes to those beginning their wellness journey.
         </p>
-        <div class="eldoa__schedule">
+        <div class="eldoa__schedule" data-eldoa-signup>
           <div class="eldoa__schedule-title">Class Schedule</div>
           <div class="eldoa__schedule-items">
-            <div class="eldoa__schedule-item">
-              <span class="eldoa__schedule-day">Monday</span>
-              <span class="eldoa__schedule-time">6:00 AM — 7:00 AM</span>
-            </div>
-            <div class="eldoa__schedule-item">
-              <span class="eldoa__schedule-day">Wednesday</span>
-              <span class="eldoa__schedule-time">6:00 AM — 7:00 AM</span>
-            </div>
-            <div class="eldoa__schedule-item">
-              <span class="eldoa__schedule-day">Friday</span>
-              <span class="eldoa__schedule-time">6:00 AM — 7:00 AM</span>
-            </div>
             <div class="eldoa__schedule-item" style="border: none; padding-bottom: 0;">
-              <span class="eldoa__schedule-day">Saturday</span>
-              <span class="eldoa__schedule-time">8:00 AM — 9:00 AM</span>
+              <span class="eldoa__schedule-day">Tuesday</span>
+              <span class="eldoa__schedule-time">9:00 AM</span>
             </div>
+          </div>
+          <div class="eldoa-signup">
+            <p class="eldoa-signup__price">Price: <span data-eldoa-price></span></p>
+            <div class="eldoa-signup__actions">
+              <button type="button" class="eldoa-signup__register" data-eldoa-open>Register</button>
+              <a class="eldoa-signup__secondary" href="/classes#signup">Class details</a>
+            </div>
+            <form class="eldoa-signup__form" data-eldoa-form hidden novalidate>
+              <p class="eldoa-signup__hint">Date and email are required. Name and phone are optional contact details for class updates.</p>
+              <div class="eldoa-signup__field">
+                <label for="home-class-date">Tuesday</label>
+                <select id="home-class-date" data-eldoa-date required>
+                  <option value="">Choose a Tuesday</option>
+                </select>
+              </div>
+              <div class="eldoa-signup__field">
+                <label for="home-class-email">Email</label>
+                <input id="home-class-email" data-eldoa-email type="email" autocomplete="email" required maxlength="254">
+              </div>
+              <div class="eldoa-signup__field">
+                <label for="home-class-name">Name (optional)</label>
+                <input id="home-class-name" data-eldoa-name type="text" autocomplete="name" maxlength="80">
+              </div>
+              <div class="eldoa-signup__field">
+                <label for="home-class-phone">Phone (optional)</label>
+                <input id="home-class-phone" data-eldoa-phone type="tel" autocomplete="tel" maxlength="40">
+              </div>
+              <p class="eldoa-signup__error" data-eldoa-error role="alert" hidden></p>
+              <button class="eldoa-signup__submit" data-eldoa-submit type="submit">Register</button>
+            </form>
           </div>
         </div>
       </div>
@@ -3246,6 +3265,7 @@ LINKPRO_EVENTS_END
 </script>
 <script src="/js/site-quotes.js" defer></script>
 <script src="/js/site-nav.js" defer></script>
+<script src="/js/eldoa-class.js" defer></script>
 <script src="/js/flute-checkout.js"></script>
 <script src="/js/event-sale.js" defer></script>
 <!-- LINKPRO_ANALYTICS_START -->

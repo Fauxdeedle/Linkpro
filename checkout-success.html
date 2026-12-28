@@ -106,7 +106,7 @@ p{color:rgba(26,26,26,.6);line-height:1.7;margin-bottom:1.5rem}
   <p class="status" id="status">Verifying payment…</p>
   <a id="continue-link" href="courses.html" style="display:none">Continue to course</a>
   <a id="retry-link" href="courses.html" style="display:none">Try checkout again</a>
-  <a class="secondary" href="courses.html">Back to courses</a>
+  <a class="secondary" id="back-link" href="courses.html">Back to courses</a>
 </div>
 <script>
 (function () {
@@ -149,6 +149,10 @@ p{color:rgba(26,26,26,.6);line-height:1.7;margin-bottom:1.5rem}
       retryEl.href = data.retryUrl;
       retryEl.style.display = 'inline-block';
     }
+    if (data && data.productId === 'eldoa-class') {
+      document.getElementById('back-link').href = '/classes';
+      document.getElementById('back-link').textContent = 'Back to classes';
+    }
   }
 
   if (!sessionId) {
@@ -169,11 +173,24 @@ p{color:rgba(26,26,26,.6);line-height:1.7;margin-bottom:1.5rem}
 
       iconEl.textContent = '✓';
       titleEl.textContent = 'Thank you!';
-      statusEl.textContent = result.data.productName ? 'Enrolled in ' + result.data.productName : 'Payment verified';
-      messageEl.textContent = result.data.accessGranted
-        ? 'Your enrollment is confirmed. This browser can open the course now. On another device, use the same email to request a login link.'
-        : 'Your enrollment is confirmed. Access your course whenever you’re ready.';
-      linkEl.href = result.data.successUrl || 'courses.html';
+      if (result.data.productId === 'eldoa-class') {
+        statusEl.textContent = result.data.classWhen
+          ? 'Booked for ' + result.data.classWhen
+          : 'Class registration confirmed';
+        messageEl.textContent = result.data.classWhen
+          ? 'Your Tuesday class is confirmed for ' + result.data.classWhen + '.'
+          : 'Your class registration is confirmed.';
+        linkEl.href = '/classes';
+        linkEl.textContent = 'Back to classes';
+        document.getElementById('back-link').href = '/classes';
+        document.getElementById('back-link').textContent = 'Back to classes';
+      } else {
+        statusEl.textContent = result.data.productName ? 'Enrolled in ' + result.data.productName : 'Payment verified';
+        messageEl.textContent = result.data.accessGranted
+          ? 'Your enrollment is confirmed. This browser can open the course now. On another device, use the same email to request a login link.'
+          : 'Your enrollment is confirmed. Access your course whenever you’re ready.';
+        linkEl.href = result.data.successUrl || 'courses.html';
+      }
       linkEl.style.display = 'inline-block';
     })
     .catch(function () {

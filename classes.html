@@ -8,6 +8,7 @@
 <meta name="description" content="Join ELDOA and myofascial stretching group classes at LINK Pro Costa Mesa. Improve posture, relieve pain, decompress your spine.">
 <link rel="stylesheet" href="/css/site-fonts.css">
 <link rel="stylesheet" href="/css/site-nav.css">
+<link rel="stylesheet" href="/css/eldoa-class.css">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}:root{--black:#0D0D0D;--charcoal:#1A1A1A;--cream:#F5F0EB;--white:#FDFCFA;--gold:#C4A265;--gold-dark:#A8894F;--muted:#8A8A8A;--serif:var(--font-display);--sans:'Inter',-apple-system,sans-serif;--transition:cubic-bezier(0.25,0.46,0.45,0.94)}html{scroll-behavior:smooth}body{font-family:var(--sans);color:var(--charcoal);background:var(--cream);-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}
 .container{max-width:1100px;margin:0 auto;padding:0 2rem}
@@ -113,6 +114,8 @@
     <p class="label" style="justify-content:center;margin-bottom:24px;color:var(--gold)">Group Classes</p>
     <h1>ELDOA & <em>Myofascial Stretching</em></h1>
     <p>Focusing on spinal health is imperative for maintaining basic functions as we age. If you're sticky, tight, or compressed in your spine, pelvis, and hips — your body ages itself. We got you.</p>
+    <p style="margin-top:16px;color:rgba(255,255,255,0.72)">Tuesday 9:00 AM</p>
+    <a href="#signup" class="btn btn-gold" style="background:#D09750">Register here</a>
   </div>
 </section>
 
@@ -131,7 +134,7 @@
           <li>Core Strength: Strengthens deep muscles that support the spine</li>
           <li>Stress Relief: Focused breathing and stretching reduces tension</li>
         </ul>
-        <a href="index.html#contact" class="btn btn-gold">Join a Class</a>
+        <a href="#signup" class="btn btn-gold" style="background:#D09750">Register here</a>
       </div>
       <div class="instructor-card reveal">
         <p class="label" style="color:var(--gold)">Your Instructor</p>
@@ -145,19 +148,50 @@
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
-  <div class="container reveal">
-    <div class="instructor-card" style="text-align:center;max-width:720px;margin:0 auto">
-      <p class="label" style="color:var(--gold);justify-content:center">Sub-brand</p>
-      <h3 style="font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,3vw,2rem);color:#fff;margin-bottom:12px">Peak Athleticism</h3>
-      <p>Young-athlete ReConditioning — timing, mobility, and structural balance beyond strength-only training.</p>
-      <a href="/peak-athleticism" class="btn btn-gold">Learn about Peak Athleticism</a>
-    </div>
-    <div class="instructor-card" style="text-align:center;max-width:720px;margin:24px auto 0">
-      <p class="label" style="color:var(--gold);justify-content:center">Coming soon</p>
-      <h3 style="font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,3vw,2rem);color:#fff;margin-bottom:12px">Small-Group Training</h3>
-      <p>Early morning small-group training with Dr. Max Karish and Dr. Rex Butler. Groups of 1 to 6, with sauna and cold plunge included.</p>
-      <a href="/small-group-training" class="btn btn-gold">Join the list</a>
+<section class="section" id="signup" data-eldoa-signup style="padding-top:0">
+  <div class="container">
+    <div class="content-grid">
+      <div class="reveal">
+        <div class="label">Small-group training</div>
+        <h2>Train with Max Karish and Dr. Rex Butler</h2>
+        <p>Groups stay small, from 1 to 6 people. Sauna and cold plunge are included. The class meets Tuesday at 9:00 AM.</p>
+        <ul class="benefits">
+          <li>Led by Max Karish and Dr. Rex Butler</li>
+          <li>Groups of 1 to 6</li>
+          <li>Sauna and cold plunge included</li>
+          <li>Tuesday 9:00 AM</li>
+          <li>Price: <span data-eldoa-price></span></li>
+        </ul>
+      </div>
+      <div class="eldoa-signup eldoa-signup--light reveal">
+        <p class="eldoa-signup__schedule">Choose a Tuesday and register for that class. Checkout records the date with the payment.</p>
+        <div class="eldoa-signup__actions">
+          <button type="button" class="eldoa-signup__register" data-eldoa-open>Register</button>
+        </div>
+        <form class="eldoa-signup__form" data-eldoa-form hidden novalidate>
+          <p class="eldoa-signup__hint">Date and email are required. Name and phone are optional contact details for class updates.</p>
+          <div class="eldoa-signup__field">
+            <label for="class-date">Tuesday</label>
+            <select id="class-date" data-eldoa-date required>
+              <option value="">Choose a Tuesday</option>
+            </select>
+          </div>
+          <div class="eldoa-signup__field">
+            <label for="class-email">Email</label>
+            <input id="class-email" data-eldoa-email type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="eldoa-signup__field">
+            <label for="class-name">Name (optional)</label>
+            <input id="class-name" data-eldoa-name type="text" autocomplete="name" maxlength="80">
+          </div>
+          <div class="eldoa-signup__field">
+            <label for="class-phone">Phone (optional)</label>
+            <input id="class-phone" data-eldoa-phone type="tel" autocomplete="tel" maxlength="40">
+          </div>
+          <p class="eldoa-signup__error" data-eldoa-error role="alert" hidden></p>
+          <button class="eldoa-signup__submit" data-eldoa-submit type="submit">Register</button>
+        </form>
+      </div>
     </div>
   </div>
 </section>
@@ -165,6 +199,7 @@
 <footer class="footer"><div class="container"><div class="footer-inner"><a href="index.html" class="footer-logo">LINK <span>PRO</span></a><p>&copy; 2026 LINK Pro. All rights reserved.</p><div class="footer-links"><a href="blog.html">Blog</a><a href="rams.html">Rams</a><a href="index.html#contact">Contact</a><a href="https://www.instagram.com/linkprosport/" target="_blank">Instagram</a></div></div></div></footer>
 <script>document.querySelectorAll('.reveal').forEach(function(el){new IntersectionObserver(function(e){e.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible')}})},{threshold:.1}).observe(el)});</script>
 <script src="/js/site-nav.js" defer></script>
+<script src="/js/eldoa-class.js" defer></script>
 <!-- LINKPRO_ANALYTICS_START -->
 <!-- Vercel Web Analytics for the linkpro project. The script is served at /_vercel/insights/* after Web Analytics is enabled. -->
 <script>

@@ -21,7 +21,7 @@ Short press bio on the media kit:
 - Credentials: California Certified Massage Therapist, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner. Media kit short form: CMT, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner.
 - Portrait: `/images/max.jpg`
 - Background: Los Angeles, gymnastics, martial arts, running, skateboarding. Came to ELDOA after chronic issues. Draws on Guy Voyer and Paul Chek.
-- Small-group training page currently titles him Dr. Max Karish. About and classes use Max Karish. Prefer the About form unless a credential is confirmed.
+- Classes and About use Max Karish, without "Dr."
 
 ## Nicolette David
 

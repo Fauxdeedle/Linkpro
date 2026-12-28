@@ -7,8 +7,12 @@ module.exports = async function handler(req, res) {
 
   const result = getFluteConfig();
   if (result.error) {
-    return res.status(result.status).json({ error: result.error });
+    return res.status(result.status).json({
+      error: result.error,
+      configured: false,
+      eldoaClass: result.eldoaClass,
+    });
   }
 
-  return res.status(200).json({ configured: result.configured });
+  return res.status(200).json({ configured: result.configured, eldoaClass: result.eldoaClass });
 };

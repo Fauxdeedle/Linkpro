@@ -107,6 +107,13 @@ p{color:rgba(26,26,26,.6);line-height:1.7;margin-bottom:2rem}
 (function () {
   var product = new URLSearchParams(window.location.search).get('product');
   if (!product) return;
+  if (product === 'eldoa-class') {
+    document.getElementById('cancel-copy').textContent = 'No charge was made. You can return to classes and try again whenever you are ready.';
+    document.getElementById('back-link').href = '/classes';
+    document.getElementById('back-link').textContent = 'Back to classes';
+    document.getElementById('retry-link').href = '/classes#signup';
+    return;
+  }
   if (/^(seminar|retreat)/.test(product)) {
     document.getElementById('cancel-copy').textContent = 'No charge was made. You can return to live events and try again whenever you’re ready.';
     document.getElementById('back-link').href = '/live-events';

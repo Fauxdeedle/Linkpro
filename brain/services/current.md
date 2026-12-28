@@ -4,10 +4,12 @@
 
 See [services.md](services.md). No public price list for consults or treatment sessions.
 
-ELDOA group classes, homepage schedule:
+ELDOA group class, homepage and `/classes`:
 
-- Monday, Wednesday, Friday: 6:00 AM to 7:00 AM
-- Saturday: 8:00 AM to 9:00 AM
+- Tuesday: 9:00 AM
+- Price: `$30` per class. Product id `eldoa-class`. Override with `FLUTE_AMOUNT_ELDOA_CLASS`.
+- Sign-up is paid and date-specific, from the homepage `#eldoa` form and `/classes#signup`.
+- Small-group training is the same Tuesday class: Max Karish and Dr. Rex Butler, groups of 1 to 6, sauna and cold plunge included.
 
 Instructor: Max Karish. Page: `/classes`.
 
@@ -34,7 +36,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Offering | URL | Status |
 |----------|-----|--------|
 | Peak Athleticism | `/peak-athleticism` | Public sub-brand. No public price. CTA to consult |
-| Small-group training | `/small-group-training` | Interest form. Groups of 1 to 6. Sauna and cold plunge. Times 7 to 8am, 8 to 9am, 6 to 7pm. Classes card still says coming soon |
+| Small-group training | `/classes#signup` | Combined with the Tuesday 9:00 AM ELDOA class. `/small-group-training` redirects to `/classes`. |
 | SomaTherapy explainer | `/somatherapy` | Public, not in main nav |
 
 ## Checkout ids

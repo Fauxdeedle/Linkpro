@@ -14,6 +14,16 @@
       "source": "/content/courses/:path*",
       "destination": "/courses",
       "permanent": false
+    },
+    {
+      "source": "/small-group-training",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/small-group-training.html",
+      "destination": "/classes",
+      "permanent": true
     }
   ]
 }
