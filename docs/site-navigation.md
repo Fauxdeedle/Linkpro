@@ -24,6 +24,7 @@ flowchart TB
     SERVICES_P["services.html"]
     SOMA["somatherapy.html"]
     CLASSES_P["classes.html"]
+    SIGNUP["/classes#signup"]
     COURSES_P["courses.html"]
     EVENTS_P["live-events.html"]
     BLOG_P["blog.html"]
@@ -89,6 +90,8 @@ flowchart TB
 
   HOME --> CONTACT
   BOOK --> CONTACT
+  HOME --> SIGNUP
+  CLASSES_P --> SIGNUP
 
   subgraph checkoutFlow [Checkout - not in nav]
     FLUTE["Flute hosted checkout"]
@@ -110,7 +113,12 @@ flowchart TB
 | Course cards (courses page) | `/pelvis-1-course.html`, `/pelvis-3-course.html`, `/llip-course.html` |
 | Homepage Pelvis 3.0 / LLIP cards | External linkprosport.com and checkout |
 | SomaTherapy | `/somatherapy` (content links; not in global nav) |
-| Classes page | `/peak-athleticism` (Peak Athleticism sub-brand) |
+| Homepage ELDOA and Myofascial Stretching cards | `/#eldoa` |
+| Homepage `#eldoa` | `/classes#signup` |
+| Services ELDOA block | `/classes#signup` |
+| About, Max Karish | `/classes#signup` |
+| `/small-group-training` | `/classes` (permanent redirect) |
+| Peak | `/peak-athleticism` (top menu; no longer a Classes page card) |
 
 ## Maintaining this map
 

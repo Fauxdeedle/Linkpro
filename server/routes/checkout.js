@@ -12,16 +12,25 @@ const router = express.Router();
 router.get('/flute-config', (_req, res) => {
   const result = getFluteConfig();
   if (result.error) {
-    return res.status(result.status).json({ error: result.error });
+    return res.status(result.status).json({
+      error: result.error,
+      configured: false,
+      eldoaClass: result.eldoaClass,
+    });
   }
-  res.json({ configured: result.configured });
+  res.json({ configured: result.configured, eldoaClass: result.eldoaClass });
 });
 
 router.post('/create-checkout-session', async (req, res) => {
   try {
     const result = await createCheckoutSession(
       req.body.productId,
-      req.body.customerEmail
+      req.body.customerEmail,
+      {
+        classDate: req.body.classDate,
+        name: req.body.name,
+        phone: req.body.phone,
+      }
     );
     if (result.error) {
       return res.status(result.status).json({ error: result.error });

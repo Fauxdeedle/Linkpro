@@ -78,6 +78,9 @@
   <script>
     const params = new URLSearchParams(window.location.search);
     const productId = params.get('product');
+    if (productId === 'eldoa-class') {
+      window.location.replace('/classes#signup');
+    }
     const backLink = document.querySelector('.back');
     if (backLink && productId && /^(seminar|retreat)/.test(productId)) {
       backLink.href = '/live-events';

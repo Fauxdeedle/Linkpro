@@ -15,7 +15,7 @@ Every public page uses the **same** top navigation—the same layout and behavio
 - **Menu items:** About and Courses expand in place. About opens Practitioners (`/about`) and Services (`/services`). Courses opens Live Courses (`/live-events`), Video Courses (`/courses`), and Training (`/classes`). Peak (`/peak-athleticism`) and Blog (`/blog`) are direct links. Labels are white, gold on hover or when that item is the open section or the current page, and the other top-level labels fade while one is active.
 - **Book a Consultation:** Gold button at the bottom of the panel → contact / booking on the home page (`/#contact`).
 
-**Not in the main nav (by design):** Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, and individual blog posts. Those are reached from page content or the footer (Reviews is still linked from the Rams footer).
+**Not in the main nav (by design):** Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, and individual blog posts. Those are reached from page content or the footer (Reviews is still linked from the Rams footer). Small-group training is a section of `/classes`.
 
 ### Scroll behavior (most pages)
 
@@ -84,9 +84,9 @@ and success URL, plus a matching checkout link on the site.
 
 Current IDs are `pelvis-1`, `llip`, `seminar-upper-limb`,
 `seminar-lower-limb`, `seminar-trunk-pelvis`, `seminar-bundle`,
-`retreat-shared-bunk`, `retreat-king-single`, and
-`retreat-king-double`. Optional environment-based price overrides are listed
-in `.env.example`.
+`retreat-shared-bunk`, `retreat-king-single`,
+`retreat-king-double`, and `eldoa-class`. Optional environment-based price overrides are listed
+in `.env.example`. The Tuesday class is `$30` unless `FLUTE_AMOUNT_ELDOA_CLASS` is set to another whole-dollar amount.
 
 ### Configuration and maintenance
 
@@ -116,7 +116,7 @@ Young-athlete **ReConditioning** sub-brand landing page. Dark theme and bronze a
 - **Hero:** Sub-brand eyebrow, headline, short subhead, logo image on the right (stacked on mobile)
 - **Body (loaded from JSON):** Intro, three “How we ReCondition” pillars, method + class info callout, expandable “What parents & coaches should know” topics, optional shoulder/throwing section, quotes, and a **Book a consultation** CTA → `/#contact`
 - **Nav:** Global site nav; link label **Peak** → `/peak-athleticism` (`data-nav-id="peak"`; active on this page via `scripts/build-nav.js`)
-- **Discovery:** Also linked from the Classes page card at the bottom of `/classes`
+- **Discovery:** Peak stays in the top menu. The Classes page no longer carries a Peak card.
 
 ### How to update copy (no HTML edits)
 
@@ -426,7 +426,7 @@ The `Purchases` tab, row 1, must stay exactly:
 |--------|------------|
 | Timestamp | When the site recorded the row, ISO 8601 UTC |
 | Email | Buyer email, lowercased |
-| Product | Name from `server/config/products.js` |
+| Product | Name from `server/config/products.js`. An ELDOA class payment appends the booked Tuesday, for example `ELDOA Group Class, 2027-01-05 9:00 AM` |
 | Product ID | Catalog id, such as `pelvis-1` or `seminar-bundle` |
 | Amount | Whole dollars from that catalog entry for a payment. A live event on sale records the sale price. Blank for a manual grant |
 | Session ID | Flute payment session id, or `manual:{email}:{courseId}` for a grant from `scripts/grant-access.js`. This is the key for updates |
@@ -493,25 +493,27 @@ Set `SURVEY_NOTIFY_EMAIL` in Vercel (and in local `.env` when testing). The exam
 
 ---
 
-## Small-group training
+## ELDOA morning class
 
-Public interest page for early morning small-group training with Dr. Max Karish and Dr. Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The page is linked from the bottom of `/classes`. It is not a separate item in the top nav.
+The Tuesday 9:00 AM class is the public ELDOA and small-group training offering. Visitors register for a specific Tuesday from the homepage `#eldoa` block and from `/classes#signup`. `/small-group-training` permanently redirects to `/classes`. Existing rows on the old `Small Group Training` sheet tab stay untouched.
 
-- **URL:** `/small-group-training` (`small-group-training.html`)
-- **Local:** `http://localhost:8080/small-group-training`
-- **Production:** `https://www.linkprosport.com/small-group-training`
+- **URLs:** `/` (`#eldoa`) and `/classes` (`#signup`)
+- **Price:** `$30`, or the whole-dollar `FLUTE_AMOUNT_ELDOA_CLASS` override
+- **Product id:** `eldoa-class`
 
-The form asks for name, email, phone, men's or women's group, and a preferred time (`7–8am`, `8–9am`, or `6–7pm`). All five are required.
+The form requires a Tuesday date and an email. Name and phone are optional contact details for class updates. A phone number is checked only when one is entered. The picker lists the next four Tuesdays in Pacific time. Today's class drops off once 9:00 AM has passed. Groups of 1 to 6 are descriptive. Checkout does not cap sign-ups.
 
-Submitting posts to `/api/small-group-training`. The server appends one row, then emails the concierge through Resend. Both have to succeed. If the sheet or the email is not configured, or either call fails, the page asks the visitor to try again. A retry after the row was saved and the email failed can add a second row.
+Submitting posts to `/api/create-checkout-session` and sends the buyer to Flute. `/checkout.html?product=eldoa-class` redirects to `/classes#signup`, so every purchase includes a date. After payment, `/checkout-success` confirms the booked Tuesday and links back to `/classes`. A retry goes to `/classes#signup`. Cancel returns to `/classes`.
 
-The From address is `ACCESS_EMAIL_FROM`. The To address is `SURVEY_NOTIFY_EMAIL` (the concierge). Reply-To is the signup email.
+`/api/flute-config` returns the live class price and available dates. Both pages read the price from there.
 
-Rows go on a separate tab, not `Purchases`. The tab defaults to `Small Group Training`. Override the name with `SMALL_GROUP_SHEET_TAB`. The first signup creates the tab when it is missing. Row 1 must stay:
+A paid sign-up writes the Purchases row with the date in the Product cell, for example `ELDOA Group Class, 2027-01-05 9:00 AM`. Product ID stays `eldoa-class`. The same payment is upserted to the `ELDOA Class Roster` tab:
 
-`Timestamp | Name | Email | Phone | Group | Preferred time`
+`Timestamp | Class date | Email | Name | Phone | Session ID`
 
-The timestamp is Pacific time. The sheet uses the same service account as Purchases: `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SERVICE_ACCOUNT_EMAIL`, and `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`. Share that spreadsheet with the service-account email as **Editor**. Do not point `SMALL_GROUP_SHEET_TAB` at the Purchases tab.
+Override the tab name with `ELDOA_ROSTER_SHEET_TAB`. Do not point it at Purchases. The first recorded payment creates the tab when it is missing. Create the tab yourself if you want the headers in place before launch. A roster failure is retried by the webhook and does not block the buyer's confirmation. The concierge email includes the class date and any name and phone.
+
+The sheet uses the same service account as Purchases: `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SERVICE_ACCOUNT_EMAIL`, and `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`.
 
 ---
 

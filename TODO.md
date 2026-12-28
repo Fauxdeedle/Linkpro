@@ -39,6 +39,7 @@ Product amounts are defined in `server/config/products.js`. Defaults match the p
 - [ ] **Retreat shared bunk room** ($1,350) — `retreat-shared-bunk`
 - [ ] **Retreat one-person king** ($2,350) — `retreat-king-single`
 - [ ] **Retreat two-person king** ($3,150) — `retreat-king-double`
+- [ ] **ELDOA Group Class** ($30) — `eldoa-class`
 
 Optional: override amounts with the matching `FLUTE_AMOUNT_*` variables listed in `.env.example`. These are internal catalog entries; Flute does not require a separate dashboard product for each item.
 
@@ -155,7 +156,7 @@ When updating site facts or brand (logo, colors, stats, contact, team bios), kee
 
 ## One Vercel function
 
-The Hobby plan allows 12 serverless functions per deployment. Access (`api/access/[action].js`) and admin (`api/admin/[[...path]].js`) are already one function each, and the public URLs are unchanged. Nine functions remain: checkout create, checkout session, Flute config, Flute webhook, course content, access, admin, the lower-limb survey, and small-group signup.
+The Hobby plan allows 12 serverless functions per deployment. Access (`api/access/[action].js`) and admin (`api/admin/[[...path]].js`) are already one function each, and the public URLs are unchanged. Eight functions remain: checkout create, checkout session, Flute config, Flute webhook, course content, access, admin, and the lower-limb survey.
 
 Later, replace those files with a single `api/[[...path]].js` that forwards every `/api/*` request to the Express app in `server/index.js`. Split `app.listen` out of that file first. Move the admin `includeFiles` in `vercel.json` onto the one function. Keep the Flute webhook reading the raw body before JSON parsing, which the Express app already does by mounting that route first. After that change, a new API route does not add a function.
 

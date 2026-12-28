@@ -2,6 +2,7 @@
 description: How LINK Pro logs completed purchases to the Google Sheet and how to change that sheet safely
 globs:
   - lib/purchase-sheet.js
+  - lib/eldoa-roster.js
   - lib/purchase-log.js
   - lib/webhooks.js
   - lib/checkout.js
@@ -38,7 +39,7 @@ Amount and product name for a payment come from `getProduct`. Courses, the semin
 
 ## Changing the sheet
 
-A new course, seminar bundle, or retreat room needs a `server/config/products.js` entry and a checkout link. A generated live event is priced from its event file instead. Do not change the sheet or `lib/purchase-sheet.js` for either.
+A new course, seminar bundle, retreat room, or the ELDOA class needs a `server/config/products.js` entry and a checkout link. A generated live event is priced from its event file instead. Do not change the Purchases columns for either. An ELDOA class payment appends the Tuesday and `9:00 AM` to the Product cell, for example `ELDOA Group Class, 2027-01-05 9:00 AM`. Product ID stays `eldoa-class`. The same payment is also upserted to the `ELDOA Class Roster` tab by Session ID.
 
 Changing columns means all of these in the same change:
 

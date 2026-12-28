@@ -15,6 +15,11 @@ function amountFromEnv(defaultAmount, ...keys) {
   return defaultAmount;
 }
 
+function wholeDollarFromEnv(defaultAmount, ...keys) {
+  const amount = amountFromEnv(defaultAmount, ...keys);
+  return Number.isInteger(amount) ? amount : defaultAmount;
+}
+
 const products = {
   'pelvis-1': {
     id: 'pelvis-1',
@@ -81,6 +86,12 @@ const products = {
     amount: amountFromEnv(3150, 'FLUTE_AMOUNT_RETREAT_KING_DOUBLE'),
     successUrl: '/nicolette-david-retreat.html',
   },
+  'eldoa-class': {
+    id: 'eldoa-class',
+    name: 'ELDOA Group Class',
+    amount: wholeDollarFromEnv(30, 'FLUTE_AMOUNT_ELDOA_CLASS'),
+    successUrl: '/classes',
+  },
 };
 
 // These ids stay in this file so the current names are not removed. Checkout for
@@ -115,4 +126,11 @@ function getProduct(id) {
   }
 }
 
-module.exports = { amountFromEnv, checkoutProduct, eventCatalogIds, products, getProduct };
+module.exports = {
+  amountFromEnv,
+  checkoutProduct,
+  eventCatalogIds,
+  products,
+  getProduct,
+  wholeDollarFromEnv,
+};

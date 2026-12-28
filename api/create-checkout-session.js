@@ -10,8 +10,12 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { productId, customerEmail } = readJsonBody(req);
-    const result = await createCheckoutSession(productId, customerEmail);
+    const { productId, customerEmail, classDate, name, phone } = readJsonBody(req);
+    const result = await createCheckoutSession(productId, customerEmail, {
+      classDate,
+      name,
+      phone,
+    });
 
     if (result.error) {
       return res.status(result.status).json({ error: result.error });

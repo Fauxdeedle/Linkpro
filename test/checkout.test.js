@@ -22,10 +22,11 @@ const expectedProducts = {
   'retreat-shared-bunk': 1350,
   'retreat-king-single': 2350,
   'retreat-king-double': 3150,
+  'eldoa-class': 30,
 };
 
 test('catalog contains every displayed checkout item at its advertised price', () => {
-  assert.equal(Object.keys(products).length, 10);
+  assert.equal(Object.keys(products).length, 11);
 
   for (const [id, amount] of Object.entries(expectedProducts)) {
     assert.equal(getProduct(id)?.amount, amount, id);
@@ -38,6 +39,8 @@ test('catalog contains every displayed checkout item at its advertised price', (
   assert.equal(getProduct('seminar-trunk-pelvis').successUrl, '/seminar-trunk-pelvis.html');
   assert.equal(products['seminar-bundle'].successUrl, '/live-events');
   assert.equal(getProduct('seminar-bundle').successUrl, '/live-events');
+  assert.equal(getProduct('eldoa-class').name, 'ELDOA Group Class');
+  assert.equal(getProduct('eldoa-class').successUrl, '/classes');
 });
 
 test('hosted session payload uses a trusted product and documented fields', () => {
@@ -236,6 +239,14 @@ test('verification resolves product metadata and terminal failures', () => {
     failed.retryUrl,
     '/checkout.html?product=seminar-lower-limb'
   );
+
+  const classRetry = formatCheckoutSession({
+    status: 'Cancelled',
+    metadata: { productId: 'eldoa-class', classDate: '2027-01-05' },
+  });
+  assert.equal(classRetry.retryUrl, '/classes#signup');
+  assert.equal(classRetry.successUrl, '/classes');
+  assert.equal(classRetry.classWhen, '2027-01-05 9:00 AM');
 
   assert.equal(
     formatCheckoutSession({ status: 'Cancelled' }).status,

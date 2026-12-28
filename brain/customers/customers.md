@@ -55,6 +55,6 @@ Known public surfaces that behave like campaigns:
 - Sample Sharks pitch
 - Rams coaching microsite
 - Peak Athleticism landing page
-- Small-group training interest list
+- ELDOA Tuesday class sign-up on the homepage and `/classes`
 
 Update this section when real campaigns are running.

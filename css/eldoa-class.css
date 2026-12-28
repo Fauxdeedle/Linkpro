@@ -1,0 +1,142 @@
+.eldoa-signup {
+  --eldoa-gold: #D09750;
+  margin-top: 28px;
+}
+
+.eldoa-signup__price,
+.eldoa-signup__schedule {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.eldoa-signup__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.eldoa-signup__register,
+.eldoa-signup__submit {
+  display: inline-block;
+  padding: 16px 40px;
+  border: 0;
+  background: var(--eldoa-gold);
+  color: #1A1A1A;
+  font: 600 0.7rem/1 Inter, -apple-system, sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.eldoa-signup__register:hover,
+.eldoa-signup__submit:hover {
+  filter: brightness(1.05);
+}
+
+.eldoa-signup__submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.eldoa-signup__secondary {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--eldoa-gold);
+  border-bottom: 1px solid transparent;
+}
+
+.eldoa-signup__secondary:hover {
+  border-bottom-color: var(--eldoa-gold);
+}
+
+.eldoa-signup__form {
+  margin-top: 24px;
+  padding: 28px 24px;
+  background: rgba(13, 13, 13, 0.55);
+  border: 1px solid rgba(208, 151, 80, 0.28);
+}
+
+.eldoa-signup--light .eldoa-signup__form {
+  background: #1A1A1A;
+  color: #fff;
+}
+
+.eldoa-signup__form[hidden] {
+  display: none !important;
+}
+
+.eldoa-signup .eldoa-signup__hint,
+.eldoa-signup--light .eldoa-signup__hint {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 20px;
+}
+
+.eldoa-signup__field {
+  margin-bottom: 16px;
+}
+
+.eldoa-signup__field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.eldoa-signup__field input,
+.eldoa-signup__field select {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 10px 0;
+  outline: none;
+}
+
+.eldoa-signup__field select option {
+  color: #1A1A1A;
+}
+
+.eldoa-signup__field input:focus,
+.eldoa-signup__field select:focus {
+  border-bottom-color: var(--eldoa-gold);
+}
+
+.eldoa-signup .eldoa-signup__error,
+.eldoa-signup--light .eldoa-signup__error {
+  color: #f0c7c2;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+#signup {
+  scroll-margin-top: 96px;
+}
+
+.eldoa-signup__error[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .eldoa-signup__form {
+    padding: 24px 18px;
+  }
+
+  .eldoa-signup__register,
+  .eldoa-signup__submit {
+    width: 100%;
+    text-align: center;
+  }
+}

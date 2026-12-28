@@ -4,7 +4,7 @@ Not approved launches. Capture ideas here so they are not mistaken for live serv
 
 ## Already half-public
 
-- Small-group training: interest page exists, classes card still says coming soon
+- Small-group training is live as the Tuesday 9:00 AM class on `/classes`.
 - Cranial Diaphragm: page exists, registration was not open, now archived
 - Pelvis 3.0 price: live at $150, catalog comment still calls the amount a placeholder
 
@@ -21,6 +21,6 @@ From `TODO.md`:
 
 - Three-seminar bundle price and whether the bundle still makes sense while Upper and Lower Limb are archived
 - Whether `/somatherapy` should be linked from Services or About
-- Whether small-group training should list Dr. Rex Butler on a public page, given he is not necessarily part of the practice
+- Dr. Rex Butler is named on `/classes` as a small-group instructor. He is still not listed as practice staff.
 
 Add new service ideas below this line. Mark each as idea, not live.
