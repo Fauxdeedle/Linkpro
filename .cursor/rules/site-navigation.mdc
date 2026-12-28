@@ -31,6 +31,8 @@ To register a new page, add it to `activeByFile` in `scripts/build-nav.js`, add 
 
 New HTML pages also need Vercel Web Analytics. Run `npm run build:analytics` so `components/site-analytics.html` is inlined before `</body>` between `<!-- LINKPRO_ANALYTICS_START -->` and `<!-- LINKPRO_ANALYTICS_END -->`.
 
+New HTML pages also need link-preview tags. Run `npm run build:social` so each page points at `https://www.linkprosport.com/og-image.jpg` between `<!-- LINKPRO_SOCIAL_START -->` and `<!-- LINKPRO_SOCIAL_END -->`. Generated event pages get those tags from `lib/event-pages.js`.
+
 ## New pages
 
 - Use the shared slide-in menu. Top-level items are About, Courses, Peak, and Blog. About and Courses expand in place; Peak and Blog are links. Add a new destination under an existing group in `components/site-nav.html` instead of a new top-level row.
