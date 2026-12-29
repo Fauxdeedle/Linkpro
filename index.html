@@ -53,8 +53,6 @@ ul { list-style: none; }
 .container { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--side-pad); width: 100%; }
 .container--narrow { max-width: 900px; }
 .container--wide { max-width: 1440px; }
-.label { font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); display: inline-flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-.label::before { content: ''; width: 40px; height: 1px; background: var(--gold); display: inline-block; }
 .section-dark { background: var(--charcoal); color: var(--text-light); }
 .section-cream { background: var(--cream); color: var(--text-dark); }
 
@@ -191,16 +189,6 @@ ul { list-style: none; }
   padding-top: 140px; padding-bottom: 80px;
   width: 100%;
 }
-.hero__label {
-  font-size: 0.65rem; font-weight: 600; letter-spacing: 0.35em;
-  text-transform: uppercase; color: var(--gold);
-  margin-bottom: 40px; display: flex; align-items: center; gap: 16px;
-  opacity: 0; transform: translateY(20px);
-  animation: heroFadeUp 0.8s var(--transition) 0.3s forwards;
-}
-.hero__label::before {
-  content: ''; width: 50px; height: 1px; background: var(--gold);
-}
 .hero__title {
   font-family: var(--font-display);
   font-size: clamp(3.5rem, 9vw, 8.5rem);
@@ -213,7 +201,7 @@ ul { list-style: none; }
   display: block;
 }
 .hero__title em {
-  font-style: italic; color: var(--gold);
+  font-style: normal; color: var(--gold);
   font-weight: inherit;
 }
 .hero__subtitle {
@@ -282,30 +270,6 @@ ul { list-style: none; }
   50% { opacity: 1; transform: scaleY(1); }
 }
 
-/* ═══════════════════════════════════════════════
-   STATS BAR
-   ═══════════════════════════════════════════════ */
-.stats-bar {
-  background: var(--charcoal-mid);
-  border-top: 1px solid rgba(196, 162, 101, 0.1);
-  border-bottom: 1px solid rgba(196, 162, 101, 0.1);
-  padding: 48px 0;
-}
-.stats-bar__inner {
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  gap: 24px; text-align: center;
-}
-.stat { padding: 0 16px; }
-.stat__number {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 3.5vw, 3rem);
-  font-weight:700; color: var(--gold);
-  line-height: 1; margin-bottom: 8px;
-}
-.stat__label {
-  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.18em;
-  text-transform: uppercase; color: var(--muted);
-}
 .teams-marquee {
   background: #0a0a0a;
   border-top: 1px solid rgba(196, 162, 101, 0.14);
@@ -370,9 +334,9 @@ ul { list-style: none; }
   text-align: center; overflow: hidden;
 }
 .quote-strip__text {
-  font-family: var(--font-display);
+  font-family: var(--font-quote);
   font-size: clamp(1.05rem, 2vw, 1.4rem);
-  font-style: italic; color: rgba(255,255,255,0.86);
+  font-weight: 400; font-style: normal; color: rgba(255,255,255,0.86);
   max-width: 760px; margin: 0 auto 16px; line-height: 1.65;
 }
 .quote-strip__attr {
@@ -423,7 +387,7 @@ ul { list-style: none; }
   margin-bottom: 32px;
 }
 .philosophy__heading em {
-  font-style: italic; color: var(--gold-dark);
+  font-style: normal; color: var(--gold-dark);
 }
 .philosophy__text {
   font-size: 1rem; font-weight: 300;
@@ -439,14 +403,14 @@ ul { list-style: none; }
   border-left: 3px solid var(--gold);
 }
 .philosophy__quote-mark {
-  font-family: var(--font-display);font-weight:700;
+  font-family: var(--font-quote);font-weight:400;
   font-size: 5rem; color: var(--gold); opacity: 0.3;
   line-height: 0.5; margin-bottom: 16px;
 }
 .philosophy__quote-text {
-  font-family: var(--font-display);
+  font-family: var(--font-quote);
   font-size: clamp(1.1rem, 1.8vw, 1.4rem);
-  font-weight:500; font-style: italic;
+  font-weight:400; font-style: normal;
   color: var(--charcoal); line-height: 1.6;
 }
 .philosophy__quote-attr {
@@ -804,7 +768,7 @@ ul { list-style: none; }
   font-weight:700; color: var(--charcoal);
   line-height: 1.15; margin-bottom: 32px;
 }
-.difference__heading em { font-style: italic; color: var(--gold-dark); }
+.difference__heading em { font-style: normal; color: var(--gold-dark); }
 .difference__text {
   font-size: 1rem; font-weight: 300;
   color: rgba(26, 26, 26, 0.7);
@@ -858,7 +822,7 @@ ul { list-style: none; }
   font-weight:700; color: var(--white);
   line-height: 1.15; margin-bottom: 28px;
 }
-.eldoa__heading em { font-style: italic; color: var(--gold); }
+.eldoa__heading em { font-style: normal; color: var(--gold); }
 .eldoa__text {
   font-size: 1rem; font-weight: 300;
   color: rgba(255,255,255,0.6); line-height: 1.85;
@@ -896,7 +860,7 @@ ul { list-style: none; }
   background: linear-gradient(135deg, var(--charcoal-mid), var(--gold-dark));
   margin-bottom: 24px; display: flex; align-items: center;
   justify-content: center; font-family: var(--font-display);font-weight:500;
-  font-size: 1.5rem; color: var(--white); font-style: italic;
+  font-size: 1.5rem; color: var(--white); font-style: normal;
   overflow: hidden;
 }
 .eldoa__bio-avatar img {
@@ -960,9 +924,9 @@ ul { list-style: none; }
 }
 .testimonial__stars svg { width: 16px; height: 16px; }
 .testimonial__text {
-  font-family: var(--font-display);
+  font-family: var(--font-quote);
   font-size: clamp(1rem, 1.4vw, 1.2rem);
-  font-weight:500; font-style: italic;
+  font-weight:400; font-style: normal;
   color: rgba(255,255,255,0.85);
   line-height: 1.7; margin-bottom: 32px;
 }
@@ -1014,7 +978,7 @@ ul { list-style: none; }
 }
 .drj__image-text {
   font-family: var(--font-display);font-weight:700;
-  font-size: 4rem; font-style: italic;
+  font-size: 4rem; font-style: normal;
   color: var(--gold); opacity: 0.15;
 }
 .drj__image-photo {
@@ -1038,7 +1002,7 @@ ul { list-style: none; }
   font-weight:700; color: var(--charcoal);
   line-height: 1.15; margin-bottom: 12px;
 }
-.drj__heading em { font-style: italic; color: var(--gold-dark); }
+.drj__heading em { font-style: normal; color: var(--gold-dark); }
 .drj__role {
   font-size: 0.7rem; font-weight: 600; letter-spacing: 0.2em;
   text-transform: uppercase; color: var(--gold-dark);
@@ -1072,7 +1036,7 @@ ul { list-style: none; }
   font-weight:700; color: var(--charcoal);
   margin-bottom: 16px;
 }
-.courses__title em { font-style: italic; color: var(--gold-dark); }
+.courses__title em { font-style: normal; color: var(--gold-dark); }
 .courses__subtitle {
   font-size: 1rem; font-weight: 300;
   color: rgba(26,26,26,0.6); max-width: 580px; margin: 0 auto;
@@ -1274,7 +1238,7 @@ ul { list-style: none; }
   font-weight:700; color: var(--white);
   margin-bottom: 16px;
 }
-.booking__title em { font-style: italic; color: var(--gold); }
+.booking__title em { font-style: normal; color: var(--gold); }
 .booking__subtitle {
   font-size: 1rem; font-weight: 300;
   color: var(--muted); max-width: 480px; margin: 0 auto;
@@ -1429,7 +1393,6 @@ ul { list-style: none; }
   .services__grid,
   .live-events__grid { grid-template-columns: repeat(2, 1fr); }
   .live-events__grid > .live-event-card--soon:nth-child(n + 3) { display: none; }
-  .stats-bar__inner { grid-template-columns: repeat(2, 1fr); gap: 32px; }
 }
 
 @media (max-width: 768px) {
@@ -1459,7 +1422,6 @@ ul { list-style: none; }
   .live-events__grid { grid-template-columns: 1fr; }
   .live-events__grid > .live-event-card--soon:nth-child(n + 2) { display: none; }
   .live-event-card { padding: 28px 24px; }
-  .stats-bar__inner { grid-template-columns: repeat(2, 1fr); }
   .teams-marquee { padding: 36px 0 40px; }
   .org-logo { padding: 0 36px; }
   .org-logo__name { font-size: 1.12rem; }
@@ -1476,7 +1438,6 @@ ul { list-style: none; }
 }
 
 @media (max-width: 480px) {
-  .stats-bar__inner { grid-template-columns: 1fr 1fr; gap: 24px; }
   .hero__title { font-size: clamp(2.6rem, 12vw, 4rem); }
   .philosophy__quote { padding: 28px; }
   .quote-strip { height: 440px; padding-inline: 20px; }
@@ -2276,7 +2237,6 @@ ul { list-style: none; }
   </div>
   <div class="hero__line"></div>
   <div class="hero__content">
-    <div class="hero__label">Costa Mesa, California</div>
     <h1 class="hero__title">
       <span>Unparalleled</span>
       <span><em>Precision</em></span>
@@ -2299,31 +2259,6 @@ ul { list-style: none; }
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════
-     STATS BAR
-     ═══════════════════════════════════════════════ -->
-<div class="stats-bar section-dark">
-  <div class="container container--wide">
-    <div class="stats-bar__inner">
-      <div class="stat reveal">
-        <div class="stat__number" data-target="15">0</div>
-        <div class="stat__label">Years of Practice</div>
-      </div>
-      <div class="stat reveal reveal-delay-1">
-        <div class="stat__number" data-target="500" data-suffix="+">0</div>
-        <div class="stat__label">Pro Athletes Treated</div>
-      </div>
-      <div class="stat reveal reveal-delay-2">
-        <div class="stat__number" data-target="12">0</div>
-        <div class="stat__label">Treatment Modalities</div>
-      </div>
-      <div class="stat reveal reveal-delay-3">
-        <div class="stat__number" data-target="100" data-suffix="%">0</div>
-        <div class="stat__label">Personalized Care</div>
-      </div>
-    </div>
-  </div>
-</div>
 
 <div class="teams-marquee" aria-label="Teams, organizations, and athletes LINK Pro has consulted and worked with">
   <span class="teams-marquee__label">Teams, organizations & athletes</span>
@@ -2359,7 +2294,6 @@ ul { list-style: none; }
   <div class="container container--wide">
     <div class="philosophy__grid">
       <div class="philosophy__left reveal">
-        <div class="label">Our Philosophy</div>
         <h2 class="philosophy__heading">
           The body is an intricate system of <em>interdependent structures</em> — with the pelvis at its core
         </h2>
@@ -2391,7 +2325,6 @@ ul { list-style: none; }
 <section class="services section-dark" id="services">
   <div class="container container&#45;&#45;wide">
     <div class="services__header reveal">
-      <div class="label" style="justify-content: center;">Treatment Modalities</div>
       <h2 class="services__title">Precision Care, Elevated</h2>
       <p class="services__subtitle">A comprehensive suite of treatments designed for those who refuse to accept anything less than extraordinary.</p>
     </div>
@@ -2452,7 +2385,6 @@ ul { list-style: none; }
 <section class="live-events section-dark" id="live-events">
   <div class="container container--wide">
     <div class="live-events__header reveal">
-      <div class="label" style="justify-content: center;">Upcoming Live Events</div>
       <h2 class="live-events__title">Hands-On Intensive Training</h2>
       <p class="live-events__subtitle">Retreats and in-person seminars from the current calendar.</p>
     </div>
@@ -2523,7 +2455,6 @@ ul { list-style: none; }
         <div class="difference__image-overlay"></div>
       </div>
       <div class="difference__content reveal reveal-delay-2">
-        <div class="label">What Sets Us Apart</div>
         <h2 class="difference__heading">
           The <em>LINK</em><br>Difference
         </h2>
@@ -2581,7 +2512,6 @@ ul { list-style: none; }
   <div class="container container--wide">
     <div class="eldoa__inner">
       <div class="eldoa__content reveal">
-        <div class="label">Group Classes</div>
         <h2 class="eldoa__heading">
           ELDOA &<br><em>Myofascial Stretching</em>
         </h2>
@@ -2622,7 +2552,6 @@ ul { list-style: none; }
 <section class="courses section-cream" id="courses">
   <div class="container container--wide">
     <div class="courses__header reveal">
-      <div class="label" style="justify-content: center;">Professional Education</div>
       <h2 class="courses__title">Courses & <em>Certifications</em></h2>
       <p class="courses__subtitle">Elevate your practice with our comprehensive course offerings — from self-paced online programs to intensive hands-on seminars led by Dr. Amstutz.</p>
     </div>
@@ -2759,8 +2688,7 @@ LINKPRO_EVENTS_END
   <div class="testimonials__bg"></div>
   <div class="container container--wide">
     <div class="testimonials__header reveal">
-      <div class="label" style="justify-content: center;">Client Experiences</div>
-      <h2 class="testimonials__title">Words From Those<br>Who <em style="font-family:var(--font-display);font-weight:500;font-style:italic;color:var(--gold)">Demand</em> the Best</h2>
+      <h2 class="testimonials__title">Words From Those<br>Who <em style="font-family:var(--font-display);font-weight:500;font-style:normal;color:var(--gold)">Demand</em> the Best</h2>
     </div>
     <div class="testimonials__grid">
       <div class="testimonial reveal">
@@ -2820,7 +2748,6 @@ LINKPRO_EVENTS_END
         </div>
       </div>
       <div class="drj__content reveal reveal-delay-2">
-        <div class="label">The Practitioner</div>
         <h2 class="drj__heading">
           Meet<br>Dr. Jason <em>Amstutz</em>
         </h2>
@@ -2852,7 +2779,6 @@ LINKPRO_EVENTS_END
   <div class="booking__bg"></div>
   <div class="container container--wide">
     <div class="booking__header reveal">
-      <div class="label" style="justify-content: center;">Begin Your Journey</div>
       <h2 class="booking__title">Book Your <em>Consultation</em></h2>
       <p class="booking__subtitle">Your path to unparalleled care begins with a single conversation.</p>
     </div>
@@ -3019,38 +2945,6 @@ LINKPRO_EVENTS_END
     reveals.forEach(function(el) { el.classList.add('visible'); });
   }
 
-  // ─── Animated Counters ───
-  const counters = document.querySelectorAll('.stat__number[data-target]');
-  if ('IntersectionObserver' in window) {
-    const counterObserver = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const target = parseInt(el.getAttribute('data-target'), 10);
-          const suffix = el.getAttribute('data-suffix') || '';
-          const duration = 2000;
-          const startTime = performance.now();
-
-          function easeOutQuart(t) { return 1 - Math.pow(1 - t, 4); }
-
-          function animate(now) {
-            const elapsed = now - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            const value = Math.floor(easeOutQuart(progress) * target);
-            el.textContent = value + suffix;
-            if (progress < 1) {
-              requestAnimationFrame(animate);
-            } else {
-              el.textContent = target + suffix;
-            }
-          }
-          requestAnimationFrame(animate);
-          counterObserver.unobserve(el);
-        }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function(el) { counterObserver.observe(el); });
-  }
 
   // ─── Parallax-lite on Hero ───
   const heroBg = document.querySelector('.hero__bg');

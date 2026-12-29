@@ -37,25 +37,6 @@ img { display: block; max-width: 100%; height: auto; }
   padding: 0 var(--side);
 }
 
-.label {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--gold-dark);
-}
-
-.label::before {
-  content: '';
-  width: 40px;
-  height: 1px;
-  background: currentColor;
-}
-
 .event-hero {
   position: relative;
   overflow: hidden;
@@ -99,15 +80,6 @@ img { display: block; max-width: 100%; height: auto; }
   text-transform: uppercase;
 }
 
-.event-hero__eyebrow {
-  margin-bottom: 20px;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
 .event-hero h1 {
   max-width: 860px;
   margin: 0 auto 16px;
@@ -119,7 +91,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 .event-hero h1 em {
-  font-style: italic;
+  font-style: normal;
   font-weight: inherit;
   color: var(--gold);
 }
@@ -295,8 +267,6 @@ img { display: block; max-width: 100%; height: auto; }
   color: var(--white);
   padding: 80px 0;
 }
-
-.event-instructor .label { color: var(--gold); }
 
 .instructor-grid {
   display: grid;

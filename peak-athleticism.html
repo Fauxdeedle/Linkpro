@@ -86,25 +86,6 @@ a { text-decoration: none; color: inherit; }
   align-items: end;
 }
 
-.peak-hero__eyebrow {
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--peak-bronze-bright);
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.peak-hero__eyebrow::before {
-  content: '';
-  width: 36px;
-  height: 1px;
-  background: var(--peak-bronze-dim);
-}
-
 .peak-hero__title {
   font-family: var(--peak-display);
   font-size: clamp(3rem, 8vw, 5.5rem);
@@ -301,9 +282,11 @@ a { text-decoration: none; color: inherit; }
 }
 
 .peak-quote {
-  font-family: var(--peak-display);
+  font-family: var(--font-quote);
   font-size: clamp(1.4rem, 3vw, 2rem);
-  letter-spacing: 0.03em;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
   line-height: 1.35;
   color: rgba(255, 255, 255, 0.75);
   border-left: 3px solid var(--peak-bronze);
@@ -504,7 +487,6 @@ a { text-decoration: none; color: inherit; }
   <div class="peak-hero__bg" aria-hidden="true"></div>
   <div class="peak-hero__inner">
     <div>
-      <p class="peak-hero__eyebrow" id="peak-hero-eyebrow">Peak Athleticism by LINK Pro</p>
       <h1 class="peak-hero__title" id="peak-hero-headline">Reconditioning the Young Athlete</h1>
       <p class="peak-hero__sub" id="peak-hero-sub">Loading…</p>
     </div>

@@ -17,14 +17,12 @@ a{text-decoration:none;color:inherit}
 .container{max-width:1100px;margin:0 auto;padding:0 2rem}
 .page-hero{padding:160px 0 80px;background:var(--charcoal);text-align:center}
 .page-hero h1{font-family:var(--serif);font-size:clamp(2.5rem,5vw,4rem);font-weight:700;color:#fff;margin-bottom:16px}
-.page-hero h1 em{font-style:italic;color:var(--gold)}
+.page-hero h1 em{font-style:normal;color:var(--gold)}
 .page-hero p{font-size:1rem;color:rgba(255,255,255,0.5);max-width:560px;margin:0 auto;line-height:1.7}
-.label{font-size:.65rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:20px;display:flex;align-items:center;gap:12px}
-.label::before{content:'';width:40px;height:1px;background:var(--gold-dark)}
 .section{padding:80px 0}
 .content-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
 .copy h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--charcoal);margin-bottom:12px;line-height:1.3}
-.copy h2 em{font-style:italic;color:var(--gold-dark)}
+.copy h2 em{font-style:normal;color:var(--gold-dark)}
 .copy .subheader{font-size:.95rem;line-height:1.6;color:rgba(26,26,26,0.72);margin-bottom:20px}
 .copy a{color:var(--gold);font-weight:700;text-decoration:none}
 .copy a:hover{color:var(--gold);text-decoration:underline}
@@ -48,7 +46,7 @@ a{text-decoration:none;color:inherit}
 .btn-gold:hover{background:#d4b87a;transform:translateY(-2px)}
 .thanks{padding:12px 0 8px}
 .thanks h2{font-family:var(--serif);font-size:2rem;font-weight:500;margin-bottom:12px;color:#fff}
-.thanks h2 em{font-style:italic;color:var(--gold)}
+.thanks h2 em{font-style:normal;color:var(--gold)}
 .thanks p{font-size:.95rem;line-height:1.7;color:rgba(255,255,255,0.7)}
 .footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.05);padding:48px 0 24px}
 .footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
@@ -144,7 +142,6 @@ a{text-decoration:none;color:inherit}
 
 <section class="page-hero">
   <div class="container">
-    <p class="label" style="justify-content:center;margin-bottom:24px;color:var(--gold)">Our Classes</p>
     <h1>Small group <em>training</em></h1>
     <p>Coached training in groups of 1 to 6. Sauna and cold plunge are included.</p>
   </div>
@@ -154,7 +151,6 @@ a{text-decoration:none;color:inherit}
   <div class="container">
     <div class="content-grid">
       <div class="copy reveal">
-        <div class="label">The class</div>
         <h2>Train in a group of <em>one to six</em></h2>
         <p class="subheader">Led by <a href="/about#eldoa-practice">Max Karish</a> and Rex Butler</p>
         <p>Small-group training at LINK is coached work in a small room. The group stays between 1 and 6 people, so the session can stay specific to the people in it.</p>
@@ -166,7 +162,6 @@ a{text-decoration:none;color:inherit}
         </ul>
       </div>
       <div class="form-card reveal" id="signup">
-        <p class="label" style="color:var(--gold)">Interest list</p>
         <h2>Join the list</h2>
         <p class="lede">Leave your name and email. A phone number is optional. We will follow up about small-group training.</p>
         <form id="interest-form" novalidate>

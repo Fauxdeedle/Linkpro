@@ -19,30 +19,18 @@ a{text-decoration:none;color:inherit}
 
 .page-hero{padding:160px 0 80px;background:var(--charcoal);text-align:center}
 .page-hero h1{font-family:var(--serif);font-size:clamp(2.5rem,5vw,4rem);font-weight:700;color:#fff;margin-bottom:16px}
-.page-hero h1 em{font-style:italic;color:var(--gold)}
+.page-hero h1 em{font-style:normal;color:var(--gold)}
 .page-hero p{font-size:1rem;color:rgba(255,255,255,0.5);max-width:560px;margin:0 auto;line-height:1.7}
 
 .container{max-width:1100px;margin:0 auto;padding:0 2rem}
 .section{padding:80px 0}
 .section-dark{background:var(--charcoal);color:#fff}
 
-.label{font-size:.65rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:12px}
-.label::before{content:'';width:40px;height:1px;background:var(--gold)}
-.label.dark{color:var(--gold-dark)}
-.label.dark::before{background:var(--gold-dark)}
-.label.center{justify-content:center}
-.label.center::before{display:none}
-
 .section-title{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;line-height:1.25;margin-bottom:16px}
-.section-title em{font-style:italic;color:var(--gold-dark)}
+.section-title em{font-style:normal;color:var(--gold-dark)}
 .section-dark .section-title em{color:var(--gold)}
 .section-lead{font-size:.95rem;line-height:1.75;color:rgba(26,26,26,0.65);max-width:720px}
 .section-dark .section-lead{color:rgba(255,255,255,0.55)}
-
-.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px}
-.fact-card{background:var(--white);border:1px solid rgba(26,26,26,0.06);padding:28px 24px;text-align:center}
-.fact-card strong{display:block;font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--charcoal);margin-bottom:8px}
-.fact-card span{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 
 .boilerplate{background:var(--white);border:1px solid rgba(26,26,26,0.08);padding:32px;margin-top:32px;position:relative}
 .boilerplate p{font-size:.95rem;line-height:1.85;color:rgba(26,26,26,0.7)}
@@ -116,11 +104,7 @@ a{text-decoration:none;color:inherit}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 @media(max-width:900px){
-  .facts-grid{grid-template-columns:repeat(2,1fr)}
   .brand-grid,.two-col,.people-grid,.type-sample,.topics{grid-template-columns:1fr}
-}
-@media(max-width:768px){
-  .facts-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -202,7 +186,6 @@ a{text-decoration:none;color:inherit}
 
 <section class="page-hero">
   <div class="container">
-    <p class="label center" style="margin-bottom:24px">Press &amp; Partnerships</p>
     <h1>LINK Pro <em>Media Kit</em></h1>
     <p>Brand assets, company overview, and spokesperson information for journalists, podcast hosts, and collaborators covering sports medicine and human performance.</p>
   </div>
@@ -210,16 +193,8 @@ a{text-decoration:none;color:inherit}
 
 <section class="section">
   <div class="container">
-    <div class="label dark">Overview</div>
     <h2 class="section-title">Concierge sports medicine rooted in <em>pelvis-centered precision</em></h2>
     <p class="section-lead">LINK Pro is a Costa Mesa, California practice delivering personalized body treatment for elite athletes and high performers. Care is grounded in osteopathic principles, BioTensegrity, and methodologies developed through mentorship with Guy Voyer, DO.</p>
-
-    <div class="facts-grid reveal">
-      <div class="fact-card"><strong>15+</strong><span>Years of practice</span></div>
-      <div class="fact-card"><strong>500+</strong><span>Pro athletes treated</span></div>
-      <div class="fact-card"><strong>12</strong><span>Treatment modalities</span></div>
-      <div class="fact-card"><strong>100%</strong><span>Personalized care</span></div>
-    </div>
 
     <div class="boilerplate reveal" id="boilerplate">
       <p>LINK Pro is a concierge sports medicine and performance studio in Costa Mesa, California. Founded by Dr. Jason Amstutz, DC, the practice treats the body as a dynamic, interconnected system—with the pelvis as a foundational anchor for movement, recovery, and long-term health. Services span comprehensive biomechanical assessment, manual osteopathy, ELDOA and myofascial stretching, post-injury recovery, and professional education for clinicians and coaches. LINK Pro’s patient roster includes NBA and NFL athletes, Olympic hopefuls, and performers who travel specifically for precision-led care.</p>
@@ -231,7 +206,7 @@ a{text-decoration:none;color:inherit}
 
     <div class="two-col reveal">
       <div>
-        <div class="label dark">At a glance</div>
+        <h3 class="section-title">At a glance</h3>
         <ul class="meta-list">
           <li><strong>Legal / brand name</strong> LINK Pro</li>
           <li><strong>Location</strong> 3134 Airway Ave, Costa Mesa, CA 92626</li>
@@ -241,7 +216,7 @@ a{text-decoration:none;color:inherit}
         </ul>
       </div>
       <div>
-        <div class="label dark">Story angles</div>
+        <h3 class="section-title">Story angles</h3>
         <ul class="topics">
           <li>Pelvis-centered biomechanics in pro sports recovery</li>
           <li>ELDOA and spinal decompression for everyday athletes</li>
@@ -257,7 +232,6 @@ a{text-decoration:none;color:inherit}
 
 <section class="section section-dark">
   <div class="container">
-    <div class="label center">Brand assets</div>
     <h2 class="section-title" style="text-align:center;color:#fff">Logos, color, and <em>typography</em></h2>
     <p class="section-lead" style="text-align:center;margin:0 auto 8px">Use official SVG files below. Maintain clear space around the mark equal to the height of the triangle icon. Do not stretch, recolor the gold, or alter the lockup.</p>
 
@@ -330,8 +304,13 @@ a{text-decoration:none;color:inherit}
     <div class="type-sample reveal">
       <div class="type-block">
         <div class="tag">Headlines — Bebas Neue</div>
-        <div class="sample-serif">Unparalleled <em style="font-style:italic;color:var(--gold)">Precision</em></div>
-        <p class="sample-sans">Used for hero and section titles. Italic emphasis in gold is part of the brand voice.</p>
+        <div class="sample-serif">Unparalleled <em style="font-style:normal;color:var(--gold)">Precision</em></div>
+        <p class="sample-sans">Used for hero and section titles. Gold marks one emphasized word.</p>
+      </div>
+      <div class="type-block">
+        <div class="tag">Quotes — Playfair Display</div>
+        <div class="sample-sans" style="font-family:var(--font-quote);font-size:1.15rem;font-weight:400;font-style:normal;color:#fff;line-height:1.6">The results speak for themselves.</div>
+        <p class="sample-sans" style="margin-top:12px">Regular 400 · Google Fonts</p>
       </div>
       <div class="type-block">
         <div class="tag">Body — Inter</div>
@@ -344,7 +323,6 @@ a{text-decoration:none;color:inherit}
 
 <section class="section">
   <div class="container">
-    <div class="label dark">Leadership</div>
     <h2 class="section-title">Spokesperson <em>bios</em></h2>
     <p class="section-lead">Short-form bios for articles, show notes, and event programs. Full team details on the <a href="/about" style="border-bottom:1px solid var(--gold-dark);color:var(--charcoal)">about page</a>.</p>
 

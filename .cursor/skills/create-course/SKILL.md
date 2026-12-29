@@ -36,7 +36,7 @@ Collect from the user (or infer from context):
 | `slug` | `pelvis-3` | filename, storage key, reset message |
 | `title` | `Pelvis 3.0` | `<title>`, hero, reset confirm |
 | `titleHtml` | `Pelvis <em>1.0</em>` | hero `<h1>` inner HTML |
-| `series` | `Pelvis Series` | hero eyebrow |
+| `series` | `Pelvis Series` | unused. Do not add a hero eyelet unless the request asks for one |
 | `description` | paragraph text | hero description + meta description |
 | `lessons` | array of `{ title, duration, description, youtube? }` | lesson list + modal (+ optional YouTube embed) |
 
@@ -57,7 +57,7 @@ Replace every `{{PLACEHOLDER}}` in the new file:
 | `{{SLUG}}` | course slug |
 | `{{TITLE}}` | full course title |
 | `{{TITLE_HTML}}` | hero heading inner HTML (e.g. `Pelvis <em>1.0</em>`) |
-| `{{SERIES}}` | series label for eyebrow |
+| `{{SERIES}}` | unused. Do not add a hero eyelet unless the request asks for one |
 | `{{DESCRIPTION}}` | hero + meta description |
 | `{{LESSON_COUNT}}` | number of lessons |
 | `{{RESET_LABEL}}` | short name for reset confirm dialog |
@@ -141,7 +141,9 @@ Every course page includes these sections in order:
 
 Match the homepage (`index.html`) design system:
 
-- Fonts: `Inter` (UI), `Bebas Neue` (headings)
+- Fonts: `Inter` (UI), `Bebas Neue` (headings), `Playfair Display` regular (quotes)
+- Gold headline emphasis stays upright. Do not italicize it.
+- Do not add an eyelet unless the request explicitly asks for one.
 - Colors: `--charcoal`, `--cream`, `--gold`, `--gold-dark`
 - Do not copy screenshot-specific styling from mockups
 - Keep inline CSS in the page (this repo has no shared CSS bundle)
