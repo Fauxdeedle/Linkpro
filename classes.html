@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.png?v=2" type="image/png" sizes="468x468">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-<title>Group Classes — LINK Pro</title>
+<title>Small Group Training — LINK Pro</title>
 <meta name="description" content="Small-group training at LINK Pro Costa Mesa. Groups of 1 to 6 with Max Karish and Rex Butler. Sauna and cold plunge included.">
 <link rel="stylesheet" href="/css/site-fonts.css">
 <link rel="stylesheet" href="/css/site-nav.css">
@@ -22,21 +22,18 @@ a{text-decoration:none;color:inherit}
 .label{font-size:.65rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:20px;display:flex;align-items:center;gap:12px}
 .label::before{content:'';width:40px;height:1px;background:var(--gold-dark)}
 .section{padding:80px 0}
-#signup{scroll-margin-top:100px}
 .content-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-.content-grid h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--charcoal);margin-bottom:20px;line-height:1.3}
-.content-grid h2 em{font-style:italic;color:var(--gold-dark)}
-.content-grid p{font-size:.92rem;line-height:1.8;color:rgba(26,26,26,0.6);margin-bottom:16px}
+.copy h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;color:var(--charcoal);margin-bottom:12px;line-height:1.3}
+.copy h2 em{font-style:italic;color:var(--gold-dark)}
+.copy .subheader{font-size:.95rem;line-height:1.6;color:rgba(26,26,26,0.72);margin-bottom:20px}
+.copy .subheader a{color:var(--gold-dark);border-bottom:1px solid rgba(208,151,80,0.45)}
+.copy .subheader a:hover{color:var(--charcoal);border-bottom-color:var(--charcoal)}
+.copy p{font-size:.92rem;line-height:1.8;color:rgba(26,26,26,0.6);margin-bottom:16px}
 .benefits{list-style:none;margin-top:24px}
 .benefits li{padding:14px 0;border-bottom:1px solid rgba(0,0,0,0.06);font-size:.9rem;color:rgba(26,26,26,0.6);display:flex;align-items:center;gap:12px}
 .benefits li::before{content:'✦';color:var(--gold-dark);font-size:.6rem}
-.instructor-card{background:var(--charcoal);padding:48px 40px}
-.instructor-card h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;color:#fff;margin-bottom:4px}
-.instructor-card .role{font-size:.7rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:block}
-.instructor-card p{font-size:.9rem;line-height:1.75;color:rgba(255,255,255,0.5)}
-.instructor-card .instructor + .instructor{margin-top:36px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.08)}
 .form-card{background:var(--charcoal);color:#fff;padding:48px 40px}
-.form-card h2{font-family:var(--serif);font-weight:500;font-size:1.8rem;margin-bottom:8px}
+.form-card h2{font-family:var(--serif);font-weight:500;font-size:1.8rem;margin-bottom:8px;color:#fff}
 .form-card .lede{font-size:.9rem;line-height:1.7;color:rgba(255,255,255,0.55);margin-bottom:28px}
 .field{margin-bottom:18px}
 .field label{display:block;margin-bottom:8px;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,0.72)}
@@ -65,7 +62,7 @@ a{text-decoration:none;color:inherit}
 .reveal.visible{opacity:1;transform:translateY(0)}
 @media(max-width:768px){
   .content-grid{grid-template-columns:1fr}
-  .instructor-card,.form-card{padding:32px 24px}
+  .form-card{padding:32px 24px}
 }
 </style>
 </head>
@@ -147,8 +144,8 @@ a{text-decoration:none;color:inherit}
 
 <section class="page-hero">
   <div class="container">
-    <p class="label" style="justify-content:center;margin-bottom:24px;color:var(--gold)">Group Classes</p>
-    <h1>Small-group <em>training</em></h1>
+    <p class="label" style="justify-content:center;margin-bottom:24px;color:var(--gold)">Our Classes</p>
+    <h1>Small group <em>training</em></h1>
     <p>Coached training in groups of 1 to 6. Sauna and cold plunge are included.</p>
   </div>
 </section>
@@ -156,78 +153,47 @@ a{text-decoration:none;color:inherit}
 <section class="section">
   <div class="container">
     <div class="content-grid">
-      <div class="reveal">
+      <div class="copy reveal">
         <div class="label">The class</div>
         <h2>Train in a group of <em>one to six</em></h2>
+        <p class="subheader">Led by <a href="/about#eldoa-practice">Max Karish</a> and Rex Butler</p>
         <p>Small-group training at LINK is coached work in a small room. The group stays between 1 and 6 people, so the session can stay specific to the people in it.</p>
         <p>Sauna and cold plunge are included. This is the current group class on the schedule. Leave your name and email if you want to be contacted as groups open.</p>
         <ul class="benefits">
           <li>Groups of 1 to 6</li>
           <li>Sauna and cold plunge included</li>
-          <li>Led by Max Karish and Rex Butler</li>
           <li>Interest list for upcoming groups</li>
         </ul>
-        <a href="#signup" class="btn btn-gold">Join the list</a>
       </div>
-      <div class="instructor-card reveal">
-        <p class="label" style="color:var(--gold)">Your Instructors</p>
-        <div class="instructor">
-          <h3>Max Karish</h3>
-          <span class="role">Lead ELDOA Instructor</span>
-          <p>Max grew up in Los Angeles moving constantly: gymnastics, martial arts, running, and skateboarding. When he developed chronic health issues that conventional medicine could not resolve, he found ELDOA, and with it a way to address the root cause instead of chasing symptoms.</p>
-          <p style="margin-top:16px">That experience shaped how he teaches. Drawing on the work of Guy Voyer and Paul Chek, Max uses ELDOA and SomaTraining to restore space at the joint, organize fascial tension patterns, and build movement that holds up under load.</p>
-        </div>
-        <div class="instructor">
-          <h3>Rex Butler</h3>
-          <span class="role">Small-group training</span>
-          <p>Rex Butler leads small-group training with Max Karish.</p>
+      <div class="form-card reveal" id="signup">
+        <p class="label" style="color:var(--gold)">Interest list</p>
+        <h2>Join the list</h2>
+        <p class="lede">Leave your name and email. A phone number is optional. We will follow up about small-group training.</p>
+        <form id="interest-form" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="field">
+            <label for="phone">Phone <span class="optional">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+          </div>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button id="interest-submit" class="btn btn-gold" type="submit">Join the list</button>
+        </form>
+        <div id="interest-thanks" class="thanks" tabindex="-1" hidden>
+          <h2>You're on the <em>list</em></h2>
+          <p>We received your signup and will be in touch about small-group training.</p>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="signup" style="padding-top:0">
-  <div class="container reveal">
-    <div class="form-card">
-      <p class="label" style="color:var(--gold)">Interest list</p>
-      <h2>Join the list</h2>
-      <p class="lede">Leave your name and email. A phone number is optional. We will follow up about small-group training.</p>
-      <form id="interest-form" novalidate>
-        <div class="hp" aria-hidden="true">
-          <label for="company">Company</label>
-          <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
-        </div>
-        <div class="field">
-          <label for="phone">Phone <span class="optional">(optional)</span></label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
-        </div>
-        <p id="form-error" class="form-error" role="alert" hidden></p>
-        <button id="interest-submit" class="btn btn-gold" type="submit">Join the list</button>
-      </form>
-      <div id="interest-thanks" class="thanks" tabindex="-1" hidden>
-        <h2>You're on the <em>list</em></h2>
-        <p>We received your signup and will be in touch about small-group training.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="container reveal">
-    <div class="instructor-card" style="text-align:center;max-width:720px;margin:0 auto">
-      <p class="label" style="color:var(--gold);justify-content:center">Sub-brand</p>
-      <h3 style="font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,3vw,2rem);color:#fff;margin-bottom:12px">Peak Athleticism</h3>
-      <p>Young-athlete ReConditioning: timing, mobility, and structural balance beyond strength-only training.</p>
-      <a href="/peak-athleticism" class="btn btn-gold">Learn about Peak Athleticism</a>
     </div>
   </div>
 </section>
