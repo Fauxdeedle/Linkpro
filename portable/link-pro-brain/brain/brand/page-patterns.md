@@ -46,6 +46,7 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 
 - Gold filled button
 - Ghost or outline secondary button
+- Body links: body size, bold, gold, no underline at rest, underline on hover
 - Uppercase gold label with leading rule
 - Reveal on scroll
 - Shared nav and footer

@@ -140,6 +140,7 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 - Use gold labels with a short leading rule.
 - Put italic gold on one emphasized word in a headline when the pattern fits.
 - Keep primary CTAs gold with charcoal text, uppercase, wide tracking.
+- Body links: same size as the surrounding text, bold, gold, no underline at rest, underline on hover. See [style_token/typography.md](style_token/typography.md).
 - Follow [page-patterns.md](page-patterns.md) for structure.
 - Follow [../voice/voice.md](../voice/voice.md) for copy.
 
@@ -238,6 +239,18 @@ CSS variables: `--font-display`, `--font-body`. Many pages alias display as `--s
 - Inter, line-height about `1.6` to `1.85`
 - Interior body often `0.92rem` to `1rem`
 - Buttons: `0.65rem` to `0.7rem`, weight `600`, tracking `0.15em` to `0.2em`, uppercase
+
+## Links
+
+Body links in page copy:
+
+- Same size as the surrounding body text
+- Bold, weight `700`
+- Gold `#D09750`
+- No underline at rest
+- Underline on hover
+
+Nav, footer, and button links keep their own chrome styles.
 
 ## Do not
 
@@ -441,6 +454,7 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 
 - Gold filled button
 - Ghost or outline secondary button
+- Body links: body size, bold, gold, no underline at rest, underline on hover
 - Uppercase gold label with leading rule
 - Reveal on scroll
 - Shared nav and footer
