@@ -223,6 +223,7 @@ img { display: block; max-width: 100%; height: auto; }
 .two-col.is-single { grid-template-columns: 1fr; max-width: 640px; }
 
 .event-section + .event-section,
+.event-details .container > p + .event-section,
 .event-inline-register + .event-section { margin-top: 56px; }
 
 .event-block h3 {
