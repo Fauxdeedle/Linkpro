@@ -41,8 +41,6 @@ function validBody(overrides = {}) {
     name: 'Ada Lovelace',
     email: 'ada@example.com',
     phone: '(949) 555-0100',
-    group: 'womens',
-    time: '7-8am',
     company: '',
     ...overrides,
   };
@@ -131,14 +129,22 @@ test('small-group signup rejects missing and invalid fields', async () => {
   const badPhone = await submitSmallGroupInterest(validBody({ phone: '555' }));
   assert.equal(badPhone.status, 400);
   assert.equal(badPhone.body.error, 'A valid phone number is required.');
+});
 
-  const badGroup = await submitSmallGroupInterest(validBody({ group: 'mixed' }));
-  assert.equal(badGroup.status, 400);
-  assert.equal(badGroup.body.error, "Choose a men's or women's group.");
+test('small-group signup accepts a missing phone number', async () => {
+  const sheet = createFetch();
+  const result = await submitSmallGroupInterest(validBody({ phone: '' }), {
+    env: sheetEnv(),
+    fetchImpl: sheet.fetchImpl,
+    now,
+  });
 
-  const badTime = await submitSmallGroupInterest(validBody({ time: 'noon' }));
-  assert.equal(badTime.status, 400);
-  assert.equal(badTime.body.error, 'Choose a preferred time.');
+  assert.equal(result.status, 200);
+  assert.equal(sheet.state.rows[1][3], '');
+
+  const email = sheet.calls.find((call) => call.href.includes('api.resend.com'));
+  const body = JSON.parse(email.options.body);
+  assert.match(body.text, /Phone: Not provided/);
 });
 
 test('small-group signup ignores a filled honeypot', async () => {
@@ -171,8 +177,8 @@ test('small-group signup appends a row and emails the concierge', async () => {
     'Ada Lovelace',
     'ada@example.com',
     '(949) 555-0100',
-    "Women's group",
-    '7–8am',
+    '',
+    '',
   ]);
   assert.match(sheet.state.rows[1][0], /Dec 14, 2026, 6:48 PM/);
 
@@ -186,14 +192,12 @@ test('small-group signup appends a row and emails the concierge', async () => {
   assert.match(body.text, /Name: Ada Lovelace/);
   assert.match(body.text, /Email: ada@example.com/);
   assert.match(body.text, /Phone: \(949\) 555-0100/);
-  assert.match(body.text, /Group: Women's group/);
-  assert.match(body.text, /Preferred time: 7–8am/);
   assert.equal(sheet.calls.some((call) => call.href.includes(':batchUpdate')), false);
 });
 
 test('small-group signup creates the tab and header row on first use', async () => {
   const sheet = createFetch({ rows: [], missingTab: true });
-  const result = await submitSmallGroupInterest(validBody({ group: 'mens', time: '6-7pm' }), {
+  const result = await submitSmallGroupInterest(validBody(), {
     env: sheetEnv(),
     fetchImpl: sheet.fetchImpl,
     now,
@@ -202,8 +206,9 @@ test('small-group signup creates the tab and header row on first use', async () 
   assert.equal(result.status, 200);
   assert.equal(sheet.calls.some((call) => call.href.includes(':batchUpdate')), true);
   assert.deepEqual(sheet.state.rows[0], HEADERS);
-  assert.equal(sheet.state.rows[1][4], "Men's group");
-  assert.equal(sheet.state.rows[1][5], '6–7pm');
+  assert.equal(sheet.state.rows[1][1], 'Ada Lovelace');
+  assert.equal(sheet.state.rows[1][4], '');
+  assert.equal(sheet.state.rows[1][5], '');
   const update = sheet.calls.find((call) => call.method === 'PUT');
   assert.match(decodeURIComponent(update.href), /Small Group Training'!A1:F2/);
 });

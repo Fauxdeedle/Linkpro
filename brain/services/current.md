@@ -4,12 +4,14 @@
 
 See [services.md](services.md). No public price list for consults or treatment sessions.
 
-ELDOA group classes, homepage schedule:
+`/classes` is the group-class page. The current class is small-group training with Max Karish and Rex Butler. Groups of 1 to 6. Sauna and cold plunge included. Interest form: name, email, optional phone.
+
+The homepage still lists an ELDOA group-class schedule:
 
 - Monday, Wednesday, Friday: 6:00 AM to 7:00 AM
 - Saturday: 8:00 AM to 9:00 AM
 
-Instructor: Max Karish. Page: `/classes`.
+Instructor on that homepage block: Max Karish.
 
 ## Online courses
 
@@ -34,7 +36,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Offering | URL | Status |
 |----------|-----|--------|
 | Peak Athleticism | `/peak-athleticism` | Public sub-brand. No public price. CTA to consult |
-| Small-group training | `/small-group-training` | Interest form. Groups of 1 to 6. Sauna and cold plunge. Times 7 to 8am, 8 to 9am, 6 to 7pm. Classes card still says coming soon |
+| Small-group training | `/classes` | Current group class. Interest form: name, email, optional phone. Groups of 1 to 6. Sauna and cold plunge. `/small-group-training` redirects here |
 | SomaTherapy explainer | `/somatherapy` | Public, not in main nav |
 
 ## Checkout ids

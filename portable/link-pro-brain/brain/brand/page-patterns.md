@@ -46,6 +46,7 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 
 - Gold filled button
 - Ghost or outline secondary button
+- Body links: body size, bold, gold, no underline at rest, underline on hover
 - Uppercase gold label with leading rule
 - Reveal on scroll
 - Shared nav and footer
@@ -57,4 +58,4 @@ Courses: Live Courses `/live-events`, Video Courses `/courses`, Training `/class
 Peak `/peak-athleticism`. Blog `/blog`.
 CTA: Book a Consultation `/#contact`.
 
-Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, blog posts.
+Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, blog posts. Small-group training lives on `/classes`.

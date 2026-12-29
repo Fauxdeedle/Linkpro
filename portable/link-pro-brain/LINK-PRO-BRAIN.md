@@ -140,6 +140,7 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 - Use gold labels with a short leading rule.
 - Put italic gold on one emphasized word in a headline when the pattern fits.
 - Keep primary CTAs gold with charcoal text, uppercase, wide tracking.
+- Body links: same size as the surrounding text, bold, gold, no underline at rest, underline on hover. See [style_token/typography.md](style_token/typography.md).
 - Follow [page-patterns.md](page-patterns.md) for structure.
 - Follow [../voice/voice.md](../voice/voice.md) for copy.
 
@@ -238,6 +239,18 @@ CSS variables: `--font-display`, `--font-body`. Many pages alias display as `--s
 - Inter, line-height about `1.6` to `1.85`
 - Interior body often `0.92rem` to `1rem`
 - Buttons: `0.65rem` to `0.7rem`, weight `600`, tracking `0.15em` to `0.2em`, uppercase
+
+## Links
+
+Body links in page copy:
+
+- Same size as the surrounding body text
+- Bold, weight `700`
+- Gold `#D09750`
+- No underline at rest
+- Underline on hover
+
+Nav, footer, and button links keep their own chrome styles.
 
 ## Do not
 
@@ -441,6 +454,7 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 
 - Gold filled button
 - Ghost or outline secondary button
+- Body links: body size, bold, gold, no underline at rest, underline on hover
 - Uppercase gold label with leading rule
 - Reveal on scroll
 - Shared nav and footer
@@ -452,7 +466,7 @@ Courses: Live Courses `/live-events`, Video Courses `/courses`, Training `/class
 Peak `/peak-athleticism`. Blog `/blog`.
 CTA: Book a Consultation `/#contact`.
 
-Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, blog posts.
+Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, blog posts. Small-group training lives on `/classes`.
 
 ---
 
@@ -775,7 +789,7 @@ Dr. Jason Amstutz personally delivers clinical treatment: assessment, treatment 
 
 Other practitioners lead their lanes:
 
-- Max Karish: ELDOA and related training
+- Max Karish: ELDOA and small-group training
 - Nicolette David: yoga and somatic education
 
 Do not write that every session in the building is conducted by Dr. Amstutz. Clinical care is his. Classes and somatic work are not.
@@ -845,7 +859,7 @@ Short press bio on the media kit:
 - Credentials: California Certified Massage Therapist, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner. Media kit short form: CMT, Certified ELDOA Trainer, SomaTraining and SomaTherapy Practitioner.
 - Portrait: `/images/max.jpg`
 - Background: Los Angeles, gymnastics, martial arts, running, skateboarding. Came to ELDOA after chronic issues. Draws on Guy Voyer and Paul Chek.
-- Small-group training page currently titles him Dr. Max Karish. About and classes use Max Karish. Prefer the About form unless a credential is confirmed.
+- About and classes use Max Karish. Prefer that form unless a credential is confirmed. He leads small-group training with Rex Butler on `/classes`.
 
 ## Nicolette David
 
@@ -876,7 +890,7 @@ Keep important people here even when they should not appear on About or the medi
 
 - Doctor in the same building as LINK Pro
 - Not necessarily part of the LINK Pro practice
-- Named on the public small-group training page and the classes card with Dr. Max Karish
+- Named on `/classes` with Max Karish as a small-group training instructor
 - Do not add him to About, leadership, or the media kit unless that decision changes
 - No credentials or bio are recorded here yet
 
@@ -1069,12 +1083,14 @@ Primary clinical CTA: Book a Consultation.
 
 See [services.md](services.md). No public price list for consults or treatment sessions.
 
-ELDOA group classes, homepage schedule:
+`/classes` is the group-class page. The current class is small-group training with Max Karish and Rex Butler. Groups of 1 to 6. Sauna and cold plunge included. Interest form: name, email, optional phone.
+
+The homepage still lists an ELDOA group-class schedule:
 
 - Monday, Wednesday, Friday: 6:00 AM to 7:00 AM
 - Saturday: 8:00 AM to 9:00 AM
 
-Instructor: Max Karish. Page: `/classes`.
+Instructor on that homepage block: Max Karish.
 
 ## Online courses
 
@@ -1099,7 +1115,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Offering | URL | Status |
 |----------|-----|--------|
 | Peak Athleticism | `/peak-athleticism` | Public sub-brand. No public price. CTA to consult |
-| Small-group training | `/small-group-training` | Interest form. Groups of 1 to 6. Sauna and cold plunge. Times 7 to 8am, 8 to 9am, 6 to 7pm. Classes card still says coming soon |
+| Small-group training | `/classes` | Current group class. Interest form: name, email, optional phone. Groups of 1 to 6. Sauna and cold plunge. `/small-group-training` redirects here |
 | SomaTherapy explainer | `/somatherapy` | Public, not in main nav |
 
 ## Checkout ids
@@ -1139,7 +1155,7 @@ Not approved launches. Capture ideas here so they are not mistaken for live serv
 
 ## Already half-public
 
-- Small-group training: interest page exists, classes card still says coming soon
+- Small-group training is the current class on `/classes`. The interest form is a test run: name, email, optional phone
 - Cranial Diaphragm: page exists, registration was not open, now archived
 - Pelvis 3.0 price: live at $150, catalog comment still calls the amount a placeholder
 
@@ -1156,7 +1172,7 @@ From `TODO.md`:
 
 - Three-seminar bundle price and whether the bundle still makes sense while Upper and Lower Limb are archived
 - Whether `/somatherapy` should be linked from Services or About
-- Whether small-group training should list Dr. Rex Butler on a public page, given he is not necessarily part of the practice
+- Rex Butler is named on `/classes` as a small-group instructor. He is still not on About or the media kit
 
 Add new service ideas below this line. Mark each as idea, not live.
 

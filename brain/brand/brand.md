@@ -44,6 +44,7 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 - Use gold labels with a short leading rule.
 - Put italic gold on one emphasized word in a headline when the pattern fits.
 - Keep primary CTAs gold with charcoal text, uppercase, wide tracking.
+- Body links: same size as the surrounding text, bold, gold, no underline at rest, underline on hover. See [style_token/typography.md](style_token/typography.md).
 - Follow [page-patterns.md](page-patterns.md) for structure.
 - Follow [../voice/voice.md](../voice/voice.md) for copy.
 

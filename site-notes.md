@@ -15,7 +15,7 @@ Every public page uses the **same** top navigation—the same layout and behavio
 - **Menu items:** About and Courses expand in place. About opens Practitioners (`/about`) and Services (`/services`). Courses opens Live Courses (`/live-events`), Video Courses (`/courses`), and Training (`/classes`). Peak (`/peak-athleticism`) and Blog (`/blog`) are direct links. Labels are white, gold on hover or when that item is the open section or the current page, and the other top-level labels fade while one is active.
 - **Book a Consultation:** Gold button at the bottom of the panel → contact / booking on the home page (`/#contact`).
 
-**Not in the main nav (by design):** Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, and individual blog posts. Those are reached from page content or the footer (Reviews is still linked from the Rams footer).
+**Not in the main nav (by design):** Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, and individual blog posts. Those are reached from page content or the footer (Reviews is still linked from the Rams footer). Small-group training is on `/classes`.
 
 ### Scroll behavior (most pages)
 
@@ -116,7 +116,7 @@ Young-athlete **ReConditioning** sub-brand landing page. Dark theme and bronze a
 - **Hero:** Sub-brand eyebrow, headline, short subhead, logo image on the right (stacked on mobile)
 - **Body (loaded from JSON):** Intro, three “How we ReCondition” pillars, method + class info callout, expandable “What parents & coaches should know” topics, optional shoulder/throwing section, quotes, and a **Book a consultation** CTA → `/#contact`
 - **Nav:** Global site nav; link label **Peak** → `/peak-athleticism` (`data-nav-id="peak"`; active on this page via `scripts/build-nav.js`)
-- **Discovery:** Also linked from the Classes page card at the bottom of `/classes`
+- **Discovery:** Peak is in the main nav. The Classes page no longer carries a Peak card.
 
 ### How to update copy (no HTML edits)
 
@@ -495,13 +495,13 @@ Set `SURVEY_NOTIFY_EMAIL` in Vercel (and in local `.env` when testing). The exam
 
 ## Small-group training
 
-Public interest page for early morning small-group training with Dr. Max Karish and Dr. Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The page is linked from the bottom of `/classes`. It is not a separate item in the top nav.
+`/classes` is the group-class page. The current class is small-group training with Max Karish and Rex Butler. Groups are 1 to 6 people. Sauna and cold plunge are included. The old `/small-group-training` URL redirects to `/classes`. It is not a separate item in the top nav.
 
-- **URL:** `/small-group-training` (`small-group-training.html`)
-- **Local:** `http://localhost:8080/small-group-training`
-- **Production:** `https://www.linkprosport.com/small-group-training`
+- **URL:** `/classes` (`classes.html`)
+- **Local:** `http://localhost:8080/classes`
+- **Production:** `https://www.linkprosport.com/classes`
 
-The form asks for name, email, phone, men's or women's group, and a preferred time (`7–8am`, `8–9am`, or `6–7pm`). All five are required.
+The form asks for name and email. Phone is optional.
 
 Submitting posts to `/api/small-group-training`. The server appends one row, then emails the concierge through Resend. Both have to succeed. If the sheet or the email is not configured, or either call fails, the page asks the visitor to try again. A retry after the row was saved and the email failed can add a second row.
 
@@ -511,7 +511,7 @@ Rows go on a separate tab, not `Purchases`. The tab defaults to `Small Group Tra
 
 `Timestamp | Name | Email | Phone | Group | Preferred time`
 
-The timestamp is Pacific time. The sheet uses the same service account as Purchases: `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SERVICE_ACCOUNT_EMAIL`, and `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`. Share that spreadsheet with the service-account email as **Editor**. Do not point `SMALL_GROUP_SHEET_TAB` at the Purchases tab.
+The test-run form writes name, email, and phone. Group and Preferred time stay blank so the existing tab headers keep matching. The timestamp is Pacific time. The sheet uses the same service account as Purchases: `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SERVICE_ACCOUNT_EMAIL`, and `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`. Share that spreadsheet with the service-account email as **Editor**. Do not point `SMALL_GROUP_SHEET_TAB` at the Purchases tab.
 
 ---
 

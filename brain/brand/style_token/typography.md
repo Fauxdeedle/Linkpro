@@ -32,6 +32,18 @@ CSS variables: `--font-display`, `--font-body`. Many pages alias display as `--s
 - Interior body often `0.92rem` to `1rem`
 - Buttons: `0.65rem` to `0.7rem`, weight `600`, tracking `0.15em` to `0.2em`, uppercase
 
+## Links
+
+Body links in page copy:
+
+- Same size as the surrounding body text
+- Bold, weight `700`
+- Gold `#D09750`
+- No underline at rest
+- Underline on hover
+
+Nav, footer, and button links keep their own chrome styles.
+
 ## Do not
 
 - Introduce a third display face on core LINK Pro pages
