@@ -1087,8 +1087,7 @@ See [services.md](services.md). No public price list for consults or treatment s
 
 The homepage still lists an ELDOA group-class schedule:
 
-- Monday, Wednesday, Friday: 6:00 AM to 7:00 AM
-- Saturday: 8:00 AM to 9:00 AM
+- Tuesday: 9:00 AM
 
 Instructor on that homepage block: Max Karish.
 
