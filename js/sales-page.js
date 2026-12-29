@@ -95,10 +95,8 @@
   }
 
   function updateProgramHero(data) {
-    var heroEyebrow = document.getElementById('peak-hero-eyebrow');
     var heroHeadline = document.getElementById('peak-hero-headline');
     var heroSub = document.getElementById('peak-hero-sub');
-    if (heroEyebrow) heroEyebrow.textContent = data.hero.eyebrow;
     if (heroHeadline) heroHeadline.textContent = data.hero.headline;
     if (heroSub) heroSub.textContent = data.hero.subheadline;
     var logo = document.getElementById('peak-logo');

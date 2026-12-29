@@ -20,11 +20,10 @@ Root-relative URLs. Clean URLs omit `.html`.
 
 ## Core marketing page
 
-1. Dark hero with eyebrow label, Bebas title, short lead, optional gold CTA
+1. Dark hero with Bebas title, short lead, optional gold CTA
 2. Cream or charcoal content sections
-3. Gold label + rule
-4. Closing CTA band, usually Book a Consultation to `/#contact`
-5. Footer with Blog, Rams, Media Kit, Contact, Instagram
+3. Closing CTA band, usually Book a Consultation to `/#contact`
+4. Footer with Blog, Rams, Media Kit, Contact, Instagram
 
 ## Interior catalog pages
 
@@ -47,7 +46,8 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 - Gold filled button
 - Ghost or outline secondary button
 - Body links: body size, bold, gold, no underline at rest, underline on hover
-- Uppercase gold label with leading rule
+- Gold, upright headline emphasis
+- Playfair Display regular for quotes
 - Reveal on scroll
 - Shared nav and footer
 

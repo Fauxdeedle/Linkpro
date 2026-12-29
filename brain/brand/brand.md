@@ -17,7 +17,7 @@ Visual system for LINK Pro pages, assets, and print-adjacent materials. Use thes
 
 ## Core look
 
-LINK Pro is charcoal, cream, and gold. Dark heroes sit under a transparent nav. Interior pages often open on cream. Gold is used for labels, italic emphasis, rules, and primary buttons. The display face is Bebas Neue. Body text is Inter.
+LINK Pro is charcoal, cream, and gold. Dark heroes sit under a transparent nav. Interior pages often open on cream. Gold is used for emphasis, rules, and primary buttons. The display face is Bebas Neue. Body text is Inter. Quotes use Playfair Display regular.
 
 The live nav lockup (`assets/brand/link-site-logo-light.svg`) is the visual reference for gold: `#D09750`, with wordmark cream `#F4EFCD`.
 
@@ -25,7 +25,7 @@ The live nav lockup (`assets/brand/link-site-logo-light.svg`) is the visual refe
 
 | Token | Value | Role |
 |-------|--------|------|
-| Gold | `#D09750` | Primary accent, buttons, labels, italic emphasis |
+| Gold | `#D09750` | Primary accent, buttons, emphasis |
 | Charcoal | `#1A1A1A` | Dark surfaces, body text on cream |
 | Black | `#0D0D0D` | Footer, deepest dark |
 | Cream | `#F5F0EB` | Light page background |
@@ -41,8 +41,9 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 - Load `/css/site-fonts.css` and `/css/site-nav.css`.
 - Use the shared nav markers and run `npm run build:nav`.
 - Use Bebas Neue for titles and Inter for body.
-- Use gold labels with a short leading rule.
-- Put italic gold on one emphasized word in a headline when the pattern fits.
+- Use Playfair Display regular for quotes and testimonials.
+- Do not add eyelets. An eyelet is a small tracked uppercase label, often gold, with a short leading rule. Use one only when the request explicitly asks for it.
+- Put gold on one emphasized word in a headline when the pattern fits. Keep that word upright. Do not italicize it.
 - Keep primary CTAs gold with charcoal text, uppercase, wide tracking.
 - Body links: same size as the surrounding text, bold, gold, no underline at rest, underline on hover. See [style_token/typography.md](style_token/typography.md).
 - Follow [page-patterns.md](page-patterns.md) for structure.

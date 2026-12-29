@@ -6,7 +6,7 @@ Use these on new pages and assets.
 
 | Name | Hex | Use |
 |------|-----|-----|
-| Gold | `#D09750` | Accent, CTA fill, labels, italic emphasis, logo mark |
+| Gold | `#D09750` | Accent, CTA fill, emphasis, logo mark |
 | Charcoal | `#1A1A1A` | Dark backgrounds, text on cream |
 | Charcoal light | `#222222` | Raised dark panels |
 | Charcoal mid | `#2A2A2A` | Secondary dark panels |

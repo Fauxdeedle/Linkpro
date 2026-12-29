@@ -37,4 +37,4 @@ Typical gold CTA: `padding: 16px 40px`. Homepage primary button includes a 16px 
 
 ## Rhythm
 
-Alternate charcoal and cream sections. Keep generous vertical space. Do not crowd labels against headlines. Labels usually sit `20px` to `24px` above the title.
+Alternate charcoal and cream sections. Keep generous vertical space. Do not add eyelets above headlines unless the request explicitly asks for one.

@@ -20,7 +20,7 @@ a{text-decoration:none;color:inherit}
 /* PRACTICE HERO */
 .practice-hero{min-height:100svh;padding:130px 0 64px;background:var(--charcoal);color:#fff;display:flex;align-items:center;overflow:hidden}
 .practice-hero__inner{width:min(880px,calc(100% - 48px));margin:0 auto;text-align:center}
-.practice-hero__eyebrow{font-size:.65rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:34px}
+.practice-hero__title{font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.05;color:#fff;margin-bottom:34px}
 .practice-diagram{position:relative;width:min(390px,70vw);aspect-ratio:1.12;margin:0 auto}
 .practice-diagram__mark{position:absolute;width:72%;height:72%;inset:14% 14%;object-fit:contain;filter:drop-shadow(0 16px 36px rgba(0,0,0,.25))}
 .practice-dot{position:absolute;width:34px;height:34px;border:1px solid rgba(196,162,101,.52);border-radius:50%;background:rgba(196,162,101,.08);display:grid;place-items:center;cursor:pointer;transition:background .35s var(--transition),border-color .35s var(--transition),box-shadow .35s var(--transition),transform .35s var(--transition);z-index:2}
@@ -41,12 +41,6 @@ a{text-decoration:none;color:inherit}
 .section{padding:80px 0}
 .section-dark{background:var(--charcoal);color:#fff}
 
-/* LABEL */
-.label{font-size:.65rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:12px}
-.label::before{content:'';width:40px;height:1px;background:var(--gold)}
-.label.dark{color:var(--gold-dark)}
-.label.dark::before{background:var(--gold-dark)}
-
 /* PRACTITIONERS */
 .practitioner{--practitioner-pad:64px;--practitioner-nav:72px;--practitioner-inset:calc(var(--practitioner-nav) + var(--practitioner-pad));padding:var(--practitioner-inset) 0 var(--practitioner-pad);background:var(--cream);scroll-margin-top:var(--practitioner-inset)}
 .practitioner--alt{background:#eee7df}
@@ -58,10 +52,8 @@ a{text-decoration:none;color:inherit}
 .practitioner--max .practitioner__portrait{object-position:center 18%}
 .practitioner--nicolette .practitioner__portrait{object-position:center 35%}
 .practitioner__content{max-width:610px}
-.practitioner__kicker{font-size:.62rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-dark);display:flex;align-items:center;gap:12px;margin-bottom:20px}
-.practitioner__kicker::before{content:'';width:28px;height:1px;background:var(--gold)}
 .practitioner__content h2{font-family:var(--serif);font-size:clamp(2.4rem,5vw,4.2rem);font-weight:700;line-height:.95;text-transform:uppercase;margin-bottom:14px}
-.practitioner__content h2 em{font-style:italic;color:var(--gold-dark)}
+.practitioner__content h2 em{font-style:normal;color:var(--gold-dark)}
 .practitioner__role{display:block;font-size:.65rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark);line-height:1.6;margin-bottom:7px}
 .practitioner__creds{font-size:.72rem;color:rgba(26,26,26,.48);line-height:1.6;margin-bottom:25px}
 .practitioner__content p{font-size:.92rem;line-height:1.85;color:rgba(26,26,26,.64);margin-top:16px}
@@ -70,7 +62,7 @@ a{text-decoration:none;color:inherit}
 .framework{padding:112px 0;background:var(--charcoal);color:#fff}
 .framework__header{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:end;margin-bottom:56px}
 .framework h2{font-family:var(--serif);font-size:clamp(2.8rem,6vw,5rem);font-weight:700;line-height:.95;text-transform:uppercase}
-.framework h2 em{display:block;font-style:italic;color:var(--gold)}
+.framework h2 em{display:block;font-style:normal;color:var(--gold)}
 .framework__lead{font-size:1.02rem;line-height:1.8;color:rgba(255,255,255,.62)}
 .framework__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08)}
 .framework__item{grid-column:span 2;background:var(--charcoal);padding:34px 30px}
@@ -79,12 +71,12 @@ a{text-decoration:none;color:inherit}
 .framework__item h3{font-family:var(--serif);font-size:1.55rem;font-weight:500;text-transform:uppercase;margin-bottom:12px}
 .framework__item p{font-size:.85rem;line-height:1.75;color:rgba(255,255,255,.5)}
 .framework__close{font-family:var(--serif);font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.25;text-align:center;max-width:840px;margin:62px auto 0;color:rgba(255,255,255,.88)}
-.framework__close em{font-style:italic;color:var(--gold)}
+.framework__close em{font-style:normal;color:var(--gold)}
 
 /* CTA BANNER */
 .cta-banner{padding:80px 0;text-align:center}
 .cta-banner h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.8rem,3vw,2.8rem);color:var(--charcoal);margin-bottom:16px}
-.cta-banner h2 em{font-style:italic;color:var(--gold-dark)}
+.cta-banner h2 em{font-style:normal;color:var(--gold-dark)}
 .cta-banner p{font-size:1rem;color:rgba(26,26,26,0.5);margin-bottom:32px}
 .btn{display:inline-block;padding:16px 40px;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;transition:all .4s}
 .btn-gold{background:var(--gold);color:var(--charcoal)}
@@ -206,7 +198,7 @@ a{text-decoration:none;color:inherit}
 
 <section class="practice-hero" aria-labelledby="practice-hero-title">
   <div class="practice-hero__inner">
-    <p class="practice-hero__eyebrow" id="practice-hero-title">Three practices. One connected system.</p>
+    <h1 class="practice-hero__title" id="practice-hero-title">Three practices. One connected system.</h1>
     <div class="practice-diagram" aria-label="Explore the three LINK Pro practices">
       <img class="practice-diagram__mark" src="/assets/brand/link-pro-logo.svg" alt="" width="338" height="294">
       <a class="practice-dot practice-dot--fascia" href="#fascia" data-practice="fascia" aria-label="Explore Fascia"></a>
@@ -229,7 +221,6 @@ a{text-decoration:none;color:inherit}
         <img class="practitioner__portrait" src="/assets/about/dr-jason-amstutz-portrait.png" alt="Dr. Jason Amstutz" width="974" height="1032" loading="lazy" decoding="async">
       </div>
       <div class="practitioner__content reveal">
-        <div class="practitioner__kicker">The Fascia Practitioner</div>
         <h2>Meet<br>Dr. Jason <em>Amstutz</em></h2>
         <span class="practitioner__role">Founder &amp; Lead Practitioner</span>
         <p class="practitioner__creds">DC, CCSP*, RTP, CSCS</p>
@@ -247,7 +238,6 @@ a{text-decoration:none;color:inherit}
         <img class="practitioner__portrait" src="/images/max.jpg" alt="Max Karish" width="736" height="1024" loading="lazy" decoding="async">
       </div>
       <div class="practitioner__content reveal">
-        <div class="practitioner__kicker">The ELDOA Practitioner</div>
         <h2>Meet<br>Max <em>Karish</em></h2>
         <span class="practitioner__role">Lead ELDOA Instructor</span>
         <p class="practitioner__creds">California Certified Massage Therapist, Certified ELDOA Trainer, SomaTraining &amp; SomaTherapy Practitioner</p>
@@ -265,7 +255,6 @@ a{text-decoration:none;color:inherit}
         <img class="practitioner__portrait" src="/images/events/nicolette-david-retreat/nicolette-portrait.jpg" alt="Nicolette David practicing yoga" width="750" height="1118" loading="lazy" decoding="async">
       </div>
       <div class="practitioner__content reveal">
-        <div class="practitioner__kicker">The Somatics Practitioner</div>
         <h2>Meet<br>Nicolette <em>David</em></h2>
         <span class="practitioner__role">Director of Yoga &amp; Somatic Education</span>
         <p>Nicolette has taught languages, literature, biology, and movement since 2001. Yoga became her life's work in 2008, when a single class showed her how moving, breathing, and paying attention could create real clarity and calm.</p>

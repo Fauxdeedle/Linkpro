@@ -113,7 +113,7 @@ Young-athlete **ReConditioning** sub-brand landing page. Dark theme and bronze a
 ### What visitors see
 
 - **URL:** `/peak-athleticism` (`peak-athleticism.html`)
-- **Hero:** Sub-brand eyebrow, headline, short subhead, logo image on the right (stacked on mobile)
+- **Hero:** Headline, short subhead, logo image on the right (stacked on mobile)
 - **Body (loaded from JSON):** Intro, three “How we ReCondition” pillars, method + class info callout, expandable “What parents & coaches should know” topics, optional shoulder/throwing section, quotes, and a **Book a consultation** CTA → `/#contact`
 - **Nav:** Global site nav; link label **Peak** → `/peak-athleticism` (`data-nav-id="peak"`; active on this page via `scripts/build-nav.js`)
 - **Discovery:** Peak is in the main nav. The Classes page no longer carries a Peak card.
@@ -136,7 +136,7 @@ All public text lives in one file:
 ### JSON structure (quick map)
 
 - `meta` — browser title and meta description
-- `hero` — eyebrow, headline, subheadline, logo alt text (headline/subhead also appear in the static hero in HTML until JS runs; keep JSON in sync with hero IDs or rely on JS to overwrite on load)
+- `hero` — headline, subheadline, logo alt text (headline/subhead also appear in the static hero in HTML until JS runs; keep JSON in sync with hero IDs or rely on JS to overwrite on load)
 - `intro` — lead line + paragraph array
 - `pillars` — array of `{ title, body }` (three cards)
 - `method` — title + paragraphs; paired on the page with `classes` (title, scheduleNote, details list)
@@ -149,7 +149,7 @@ The `_comment` key at the top of the JSON is for editors only; the renderer igno
 
 ### Technical notes
 
-- On load, `js/sales-page.js` fetches `/content/peak-athleticism.json` and injects HTML into `#peak-content`. Hero fields `#peak-hero-eyebrow`, `#peak-hero-headline`, `#peak-hero-sub` are updated from the same JSON.
+- On load, `js/sales-page.js` fetches `/content/peak-athleticism.json` and injects HTML into `#peak-content`. Hero fields `#peak-hero-headline` and `#peak-hero-sub` are updated from the same JSON.
 - If the fetch fails, visitors see a short error message in the content area.
 - Scroll-in animations use the same `.reveal` / `.visible` pattern as other pages (observer attached after render).
 
@@ -569,7 +569,7 @@ The command writes `{slug}.html`, refreshes the cards on `live-events.html` and 
 
 Edit `content/events/{slug}.json`, then run `npm run build:events` again. Do not hand-edit the generated `{slug}.html`. The next build replaces those edits.
 
-`hero.titleHtml` and `hero.metaHtml` are inserted as HTML, so an italic word uses `<em>` and a line break uses `<br>`. Every other field is plain text.
+`hero.titleHtml` and `hero.metaHtml` are inserted as HTML, so a gold highlight uses `<em>` and a line break uses `<br>`. Keep the highlight upright. Every other field is plain text. Do not add an eyelet unless the request explicitly asks for one.
 
 ### End or remove an event
 

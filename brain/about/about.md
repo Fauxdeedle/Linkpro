@@ -34,15 +34,6 @@ The body is an interdependent system with the pelvis at its core. Treat the root
 
 Homepage quote: "True healing begins when we stop treating the body in isolation and start understanding it as a unified, intelligent system." Dr. Jason Amstutz
 
-## Public stats
-
-From the homepage and media kit:
-
-- 15+ years of practice
-- 500+ pro athletes treated
-- 12 treatment modalities
-- 100% personalized care
-
 ## Contact
 
 - Address: 3134 Airway Ave, Costa Mesa, CA 92626

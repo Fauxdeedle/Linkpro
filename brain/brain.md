@@ -21,6 +21,13 @@ This brain is the source of truth for brand, voice, company, customers, and serv
 | [customers](customers/customers.md) | Audiences, testimonials, placeholder roster | Conversion, social proof, campaigns |
 | [services](services/services.md) | Current, past, and idea offerings | Catalogs, pricing, new pages |
 
+## Canonical decisions (2026-12-28)
+
+- Headline emphasis is gold and upright. Do not italicize it.
+- Quotes and testimonials use Playfair Display regular.
+- Eyelets are off. An eyelet is a small tracked uppercase label, often with a short gold rule. Use one only when the request explicitly asks for it.
+- The homepage and media kit do not show the old practice stats bar.
+
 ## Canonical decisions (2026-12-19)
 
 - New copy follows the brand-voice skill. Live-site wording that conflicts with that skill is legacy. See [voice/legacy-site.md](voice/legacy-site.md).

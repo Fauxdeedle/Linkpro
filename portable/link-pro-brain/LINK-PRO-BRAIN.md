@@ -63,6 +63,13 @@ This brain is the source of truth for brand, voice, company, customers, and serv
 | [customers](customers/customers.md) | Audiences, testimonials, placeholder roster | Conversion, social proof, campaigns |
 | [services](services/services.md) | Current, past, and idea offerings | Catalogs, pricing, new pages |
 
+## Canonical decisions (2026-12-28)
+
+- Headline emphasis is gold and upright. Do not italicize it.
+- Quotes and testimonials use Playfair Display regular.
+- Eyelets are off. An eyelet is a small tracked uppercase label, often with a short gold rule. Use one only when the request explicitly asks for it.
+- The homepage and media kit do not show the old practice stats bar.
+
 ## Canonical decisions (2026-12-19)
 
 - New copy follows the brand-voice skill. Live-site wording that conflicts with that skill is legacy. See [voice/legacy-site.md](voice/legacy-site.md).
@@ -113,7 +120,7 @@ Visual system for LINK Pro pages, assets, and print-adjacent materials. Use thes
 
 ## Core look
 
-LINK Pro is charcoal, cream, and gold. Dark heroes sit under a transparent nav. Interior pages often open on cream. Gold is used for labels, italic emphasis, rules, and primary buttons. The display face is Bebas Neue. Body text is Inter.
+LINK Pro is charcoal, cream, and gold. Dark heroes sit under a transparent nav. Interior pages often open on cream. Gold is used for emphasis, rules, and primary buttons. The display face is Bebas Neue. Body text is Inter. Quotes use Playfair Display regular.
 
 The live nav lockup (`assets/brand/link-site-logo-light.svg`) is the visual reference for gold: `#D09750`, with wordmark cream `#F4EFCD`.
 
@@ -121,7 +128,7 @@ The live nav lockup (`assets/brand/link-site-logo-light.svg`) is the visual refe
 
 | Token | Value | Role |
 |-------|--------|------|
-| Gold | `#D09750` | Primary accent, buttons, labels, italic emphasis |
+| Gold | `#D09750` | Primary accent, buttons, emphasis |
 | Charcoal | `#1A1A1A` | Dark surfaces, body text on cream |
 | Black | `#0D0D0D` | Footer, deepest dark |
 | Cream | `#F5F0EB` | Light page background |
@@ -137,8 +144,9 @@ Hover and pressed golds have not been redefined against `#D09750`. Until they ar
 - Load `/css/site-fonts.css` and `/css/site-nav.css`.
 - Use the shared nav markers and run `npm run build:nav`.
 - Use Bebas Neue for titles and Inter for body.
-- Use gold labels with a short leading rule.
-- Put italic gold on one emphasized word in a headline when the pattern fits.
+- Use Playfair Display regular for quotes and testimonials.
+- Do not add eyelets. An eyelet is a small tracked uppercase label, often gold, with a short leading rule. Use one only when the request explicitly asks for it.
+- Put gold on one emphasized word in a headline when the pattern fits. Keep that word upright. Do not italicize it.
 - Keep primary CTAs gold with charcoal text, uppercase, wide tracking.
 - Body links: same size as the surrounding text, bold, gold, no underline at rest, underline on hover. See [style_token/typography.md](style_token/typography.md).
 - Follow [page-patterns.md](page-patterns.md) for structure.
@@ -164,7 +172,7 @@ Use these on new pages and assets.
 
 | Name | Hex | Use |
 |------|-----|-----|
-| Gold | `#D09750` | Accent, CTA fill, labels, italic emphasis, logo mark |
+| Gold | `#D09750` | Accent, CTA fill, emphasis, logo mark |
 | Charcoal | `#1A1A1A` | Dark backgrounds, text on cream |
 | Charcoal light | `#222222` | Raised dark panels |
 | Charcoal mid | `#2A2A2A` | Secondary dark panels |
@@ -214,18 +222,23 @@ Loaded from `css/site-fonts.css` via Google Fonts.
 |------|--------|----------|
 | Display | Bebas Neue | Impact, sans-serif |
 | Body | Inter | -apple-system, BlinkMacSystemFont, sans-serif |
+| Quotes | Playfair Display, regular 400 | Georgia, serif |
 | Peak and Rams body | Archivo | system-ui, sans-serif |
 
-CSS variables: `--font-display`, `--font-body`. Many pages alias display as `--serif` even though Bebas Neue is a sans display face.
+CSS variables: `--font-display`, `--font-body`, `--font-quote`. Many pages alias display as `--serif` even though Bebas Neue is a sans display face.
 
 ## Display
 
 - Heroes: `clamp(2.5rem, 5vw, 4rem)` on interior pages. Homepage hero is larger and split across lines.
 - Weight on many pages is `700`. Bebas Neue is a single-weight face, so extra bolding is synthetic.
-- Emphasis: one word or short phrase in `<em>`, italic, gold.
+- Emphasis: one word or short phrase in `<em>`, gold, upright. Do not italicize the highlight.
 - Live headlines are often uppercase because of the face. New marketing headlines in the voice skill prefer sentence case unless the title is a formal course name. On the site, Bebas Neue still renders as caps. Keep the face. Write the source string in sentence case when the skill applies, unless matching an existing course or event title.
 
-## Labels
+## Eyelets
+
+Do not use eyelets unless the request explicitly asks for one. An eyelet is a small tracked uppercase label, often gold, with a short leading rule, such as a gold line followed by a location or section kicker.
+
+When one is requested:
 
 - Size about `0.65rem` to `0.7rem`
 - Weight `600`
@@ -252,11 +265,18 @@ Body links in page copy:
 
 Nav, footer, and button links keep their own chrome styles.
 
+## Quotes
+
+Testimonial and pull-quote text uses Playfair Display regular: `font-weight: 400`, `font-style: normal`. Do not italicize quotes.
+
 ## Do not
 
-- Introduce a third display face on core LINK Pro pages
+- Introduce another display face on core LINK Pro pages
 - Use Inter for hero titles
-- Recolor italic emphasis to a non-gold accent on core pages
+- Use Bebas Neue for quotes
+- Recolor headline emphasis to a non-gold accent on core pages
+- Italicize gold headline emphasis
+- Add an eyelet unless the request explicitly asks for one
 
 ---
 
@@ -301,7 +321,7 @@ Typical gold CTA: `padding: 16px 40px`. Homepage primary button includes a 16px 
 
 ## Rhythm
 
-Alternate charcoal and cream sections. Keep generous vertical space. Do not crowd labels against headlines. Labels usually sit `20px` to `24px` above the title.
+Alternate charcoal and cream sections. Keep generous vertical space. Do not add eyelets above headlines unless the request explicitly asks for one.
 
 ---
 
@@ -428,11 +448,10 @@ Root-relative URLs. Clean URLs omit `.html`.
 
 ## Core marketing page
 
-1. Dark hero with eyebrow label, Bebas title, short lead, optional gold CTA
+1. Dark hero with Bebas title, short lead, optional gold CTA
 2. Cream or charcoal content sections
-3. Gold label + rule
-4. Closing CTA band, usually Book a Consultation to `/#contact`
-5. Footer with Blog, Rams, Media Kit, Contact, Instagram
+3. Closing CTA band, usually Book a Consultation to `/#contact`
+4. Footer with Blog, Rams, Media Kit, Contact, Instagram
 
 ## Interior catalog pages
 
@@ -455,7 +474,8 @@ JSON plus `js/sales-page.js`. Proposal pages default to `noindex` and stay out o
 - Gold filled button
 - Ghost or outline secondary button
 - Body links: body size, bold, gold, no underline at rest, underline on hover
-- Uppercase gold label with leading rule
+- Gold, upright headline emphasis
+- Playfair Display regular for quotes
 - Reveal on scroll
 - Shared nav and footer
 
@@ -800,15 +820,6 @@ The body is an interdependent system with the pelvis at its core. Treat the root
 
 Homepage quote: "True healing begins when we stop treating the body in isolation and start understanding it as a unified, intelligent system." Dr. Jason Amstutz
 
-## Public stats
-
-From the homepage and media kit:
-
-- 15+ years of practice
-- 500+ pro athletes treated
-- 12 treatment modalities
-- 100% personalized care
-
 ## Contact
 
 - Address: 3134 Airway Ave, Costa Mesa, CA 92626
@@ -919,7 +930,6 @@ Unknown as a complete list.
 
 Public signals only:
 
-- Homepage stats claim 500+ pro athletes treated
 - Marquee categories: NFL, NHL, NBA athletes, 49ers, Hawks, PGA Tour, Olympic athletes
 - Named public voices are testimonials, not a roster. See [testimonials.md](testimonials.md)
 - Sample B2B page: San Jose Sharks staff proposal at `/sharks-proposal` (`noindex`)

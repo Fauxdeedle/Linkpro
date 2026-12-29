@@ -15,7 +15,6 @@ Unknown as a complete list.
 
 Public signals only:
 
-- Homepage stats claim 500+ pro athletes treated
 - Marquee categories: NFL, NHL, NBA athletes, 49ers, Hawks, PGA Tour, Olympic athletes
 - Named public voices are testimonials, not a roster. See [testimonials.md](testimonials.md)
 - Sample B2B page: San Jose Sharks staff proposal at `/sharks-proposal` (`noindex`)
