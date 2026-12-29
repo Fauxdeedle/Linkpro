@@ -525,6 +525,7 @@ Generated pages:
 - `/cranial-diaphragm` — August 1–5, Dallas, registration not open
 - `/seminar-lower-limb` — September 25–27, Costa Mesa, $1,500
 - `/seminar-trunk-pelvis` — December 4, 5, and 6, Costa Mesa, $1,500
+- `/ben-prentiss-training` — February 27 and 28, 2027, Costa Mesa, registration not open. Title, venue, schedule, and tuition are still being settled.
 
 The Baja retreat stays at `/nicolette-david-retreat`. That page is written by hand. The record is archived, so its card is off `/live-events` and off the homepage. The page itself stays up.
 
@@ -588,6 +589,9 @@ The retreat record uses `pageMode: "static"`, `listOn: ["events"]`, and `archive
 - `price` — whole dollars Flute charges. Omit it, and `productId`, when registration is not open.
 - `productId` — Flute checkout id. For a generated event this is the slug once a price is set.
 - `hero`, `details`, `instructor`, `gallery`, `cta` — the page body
+- `theme` — set to `canonical` to use the `#D09750` gold on that page. Leave it out to keep the shared event gold.
+- `cta.soonTitle` and `cta.soonBody` — optional register-band copy shown while registration is closed. Once a price opens registration, the band switches to `cta.title` and `cta.body`.
+- `catalog.soonCtaLabel` — optional button on a coming-soon catalog card that opens the event page.
 - `details.intro` — opening paragraphs. An array is several paragraphs.
 - `details.registerLink` — optional text that links to the register band, such as `Register here.`
 - `details.sections` — optional blocks for a longer page. Each section can include `heading`, `paragraphs`, `bullets`, `closing`, nested `blocks` (same fields), and `facts` (`label` and `text`). Set `details.label` and `details.heading` to `""` when those default titles should not appear. Leave `sections` out when a schedule list and logistics column are enough.

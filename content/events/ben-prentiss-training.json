@@ -1,0 +1,101 @@
+{
+  "_comment": "Draft event. Still to confirm: official title, venue, daily schedule, tuition, and an instructor portrait. Add a whole-dollar price and set productId to the slug and status to upcoming to open registration. Saving a price in /admin does the same.",
+  "slug": "ben-prentiss-training",
+  "status": "coming-soon",
+  "pageMode": "generated",
+  "theme": "canonical",
+  "listOn": ["events", "home"],
+  "sort": 20,
+  "dateLabel": "February 27 and 28, 2027",
+  "catalog": {
+    "month": "FEB",
+    "days": "27–28",
+    "title": "Off-Season and In-Season Training with Ben Prentiss",
+    "location": "Costa Mesa, CA",
+    "summary": "Corrective exercise and performance training often stop short of each other. On February 27 and 28, 2027, Ben Prentiss teaches the progression he uses to carry high-level athletes from early preparation back to sport.",
+    "soonCtaLabel": "Learn more",
+    "ctaLabel": "View training"
+  },
+  "meta": {
+    "title": "Off-Season and In-Season Training with Ben Prentiss | LINK Pro",
+    "description": "Ben Prentiss teaches his off-season and in-season training system for high-level athletes, including isometric programming and flywheel iso-inertial training. February 27 and 28, 2027 in Costa Mesa."
+  },
+  "hero": {
+    "titleHtml": "Off-Season and In-Season Training with <em>Ben Prentiss</em>",
+    "tagline": "A framework for the space between corrective exercise and high-performance training.",
+    "metaHtml": "February 27 and 28, 2027<br><strong>Costa Mesa, CA</strong>"
+  },
+  "details": {
+    "label": "",
+    "heading": "",
+    "intro": [
+      "Corrective exercise and high-performance training often leave a gap between them. An athlete can finish rehab and still lack a clear progression back to the field, the turf, or the ice.",
+      "Dr. Jason Amstutz and Dr. Rex Butler of Telos Method are hosting Ben Prentiss of Prentiss Hockey Performance to teach his system for off-season, in-season, and preparatory training of high-level athletes.",
+      "His work takes what is known about isometric training and applies it in the gym, in collaboration with the rehab team. He will teach the progression he uses, from the early preparatory phase through the return to sport."
+    ],
+    "registerLink": "Register here.",
+    "sections": [
+      {
+        "heading": "What you'll learn",
+        "bullets": [
+          "How Ben Prentiss structures off-season, in-season, and preparatory training for high-level athletes",
+          "The concepts behind his Quadcurrent system",
+          "The different types of isometrics and how to program them across each phase",
+          "The basics of flywheel iso-inertial training and where it fits in a program",
+          "How to train deceleration as part of an athlete's preparation",
+          "How to coordinate training with the rehab team as an athlete returns to sport"
+        ]
+      },
+      {
+        "heading": "Who this training is for",
+        "paragraphs": [
+          "This training is for practitioners who work in the gray area between corrective exercise and performance training:"
+        ],
+        "bullets": [
+          "Performance doctors",
+          "Performance therapists",
+          "Practitioners who combine training with corrective exercise"
+        ]
+      },
+      {
+        "heading": "Details",
+        "facts": [
+          {
+            "label": "Dates",
+            "text": "February 27 and 28, 2027"
+          },
+          {
+            "label": "Location",
+            "text": "Costa Mesa, CA"
+          },
+          {
+            "label": "Instructor",
+            "text": "Ben Prentiss, Prentiss Hockey Performance"
+          },
+          {
+            "label": "Hosts",
+            "text": "Dr. Jason Amstutz and Dr. Rex Butler of Telos Method"
+          }
+        ]
+      }
+    ],
+    "schedule": []
+  },
+  "instructor": {
+    "label": "Your instructor",
+    "name": "Ben Prentiss",
+    "role": "Prentiss Hockey Performance, Stamford, Connecticut",
+    "bio": [
+      "Ben Prentiss trains high-level athletes at Prentiss Hockey Performance in Stamford, Connecticut. His work centers on his Quadcurrent concepts, isometric programming, and iso-inertial training.",
+      "His approach bridges corrective exercise and high-performance training, and it has shaped how Dr. Jason Amstutz and Dr. Rex Butler work with athletes in that space."
+    ]
+  },
+  "gallery": [],
+  "cta": {
+    "title": "Register for this training",
+    "body": "February 27 and 28, 2027 in Costa Mesa with Ben Prentiss.",
+    "buttonText": "Register",
+    "soonTitle": "Registration opens soon",
+    "soonBody": "The schedule, venue, and tuition will be posted here once they are confirmed."
+  }
+}

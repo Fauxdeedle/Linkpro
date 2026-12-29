@@ -884,6 +884,7 @@ Short press bio on the media kit:
 
 - Bryce Turner: co-instructor, Lumbo-Pelvic-Femoral Complex Workshop
 - Scott Herrara: featured faculty on the archived Cranial Diaphragm event
+- Ben Prentiss: instructor for the February 27 and 28, 2027 training at `/ben-prentiss-training`. Prentiss Hockey Performance, Stamford, Connecticut. His system is called Quadcurrent. No portrait yet
 
 ## Name spellings
 
@@ -902,6 +903,7 @@ Keep important people here even when they should not appear on About or the medi
 - Doctor in the same building as LINK Pro
 - Not necessarily part of the LINK Pro practice
 - Named on `/classes` with Max Karish as a small-group training instructor
+- Co-host with Dr. Jason Amstutz of the Ben Prentiss training at `/ben-prentiss-training`, where he is named as Dr. Rex Butler of Telos Method
 - Do not add him to About, leadership, or the media kit unless that decision changes
 - No credentials or bio are recorded here yet
 
@@ -1116,6 +1118,7 @@ Catalog: `/courses`. Lifetime access after purchase. Lessons in `content/courses
 | Event | Where | Price | Notes |
 |-------|--------|-------|--------|
 | Lumbo-Pelvic-Femoral Complex Workshop | Seal Beach, Feb 5 to 7. Register on ELDOA USA | Early $749, regular $799. Friday only early $249, regular $299 | Partner checkout. LINK Pro does not take payment. Faculty: Dr. Jason Amstutz and Bryce Turner |
+| Off-Season and In-Season Training with Ben Prentiss | `/ben-prentiss-training`, Costa Mesa, Feb 27 and 28, 2027 | **Unresolved** | Coming soon. Registration is not open. Hosts: Dr. Jason Amstutz and Dr. Rex Butler of Telos Method. Title, venue, schedule, and tuition are placeholders until confirmed |
 | Fascia Normalization and 2TLS: Trunk and Pelvis | Costa Mesa, Dec 4 to 6 | **$1,500** canonical | Live catalog currently shows $1,600. Do not treat $1,600 as canonical |
 | Three-seminar bundle | `/live-events` | **Unresolved** | Page shows was $4,500, now $3,750. Upper and Lower Limb seminars are archived off the catalog. Do not publish a new bundle claim until the price is confirmed |
 

@@ -7,6 +7,7 @@ Keep important people here even when they should not appear on About or the medi
 - Doctor in the same building as LINK Pro
 - Not necessarily part of the LINK Pro practice
 - Named on `/classes` with Max Karish as a small-group training instructor
+- Co-host with Dr. Jason Amstutz of the Ben Prentiss training at `/ben-prentiss-training`, where he is named as Dr. Rex Butler of Telos Method
 - Do not add him to About, leadership, or the media kit unless that decision changes
 - No credentials or bio are recorded here yet
 

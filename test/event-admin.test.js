@@ -681,3 +681,9 @@ test('a sale stays on through the Pacific end date', () => {
   assert.equal(activeSalePrice(1500, sale, new Date('2026-12-16T08:00:00Z')), null);
   assert.equal(activeSalePrice(1500, { percent: 20 }, new Date('2026-12-16T08:00:00Z')), 1200);
 });
+
+test('a year in the event date is not read as a day', () => {
+  const { parseDateLabel } = require('../lib/event-fields');
+  assert.deepEqual(parseDateLabel('February 27 and 28, 2027'), { month: 'FEB', days: '27–28' });
+  assert.deepEqual(parseDateLabel('March 3, 2027'), { month: 'MAR', days: '3' });
+});

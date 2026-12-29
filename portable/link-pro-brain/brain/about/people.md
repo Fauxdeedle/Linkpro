@@ -35,6 +35,7 @@ Short press bio on the media kit:
 
 - Bryce Turner: co-instructor, Lumbo-Pelvic-Femoral Complex Workshop
 - Scott Herrara: featured faculty on the archived Cranial Diaphragm event
+- Ben Prentiss: instructor for the February 27 and 28, 2027 training at `/ben-prentiss-training`. Prentiss Hockey Performance, Stamford, Connecticut. His system is called Quadcurrent. No portrait yet
 
 ## Name spellings
 

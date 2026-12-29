@@ -13,6 +13,11 @@
   --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
+.event-theme-canonical {
+  --gold: #d09750;
+  --gold-dark: #d09750;
+}
+
 *,
 *::before,
 *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -44,6 +49,12 @@ img { display: block; max-width: 100%; height: auto; }
   padding: 168px var(--side) 72px;
   background:
     radial-gradient(ellipse 70% 55% at 50% 20%, rgba(196, 162, 101, 0.14), transparent 58%),
+    var(--charcoal);
+}
+
+.event-theme-canonical .event-hero {
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 20%, rgba(208, 151, 80, 0.14), transparent 58%),
     var(--charcoal);
 }
 
