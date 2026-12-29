@@ -339,3 +339,37 @@ test('coming-soon catalog card links the title and does not sell a seat', () => 
   assert.doesNotMatch(card, /seminar-cta/);
   assert.doesNotMatch(card, /checkout\.html/);
 });
+
+test('coming-soon copy and card link give way to registration once the event opens', () => {
+  const draft = event({
+    slug: 'draft-event',
+    status: 'coming-soon',
+    productId: undefined,
+    theme: 'canonical',
+    catalog: { ...event().catalog, priceLabel: undefined, soonCtaLabel: 'Learn more' },
+    cta: {
+      title: 'Register for this training',
+      body: 'Open body.',
+      buttonText: 'Register',
+      soonTitle: 'Registration opens soon',
+      soonBody: 'Details to follow.',
+    },
+  });
+  const page = renderEventPage(draft);
+  assert.match(page, /<body class="event-theme-canonical">/);
+  assert.match(page, /Registration opens soon/);
+  assert.match(page, /Details to follow\./);
+  assert.doesNotMatch(page, /checkout\.html/);
+  const card = renderCatalog([draft], 'events', 'courses');
+  assert.match(card, /Coming Soon/);
+  assert.match(card, /href="\/draft-event" class="seminar-cta">Learn more/);
+
+  const open = { ...draft, status: 'upcoming', productId: 'draft-event' };
+  const openPage = renderEventPage(open);
+  assert.match(openPage, /Register for this training/);
+  assert.match(openPage, /Open body\./);
+  assert.doesNotMatch(openPage, /Registration opens soon/);
+  assert.match(openPage, /checkout\.html\?product=draft-event/);
+  assert.doesNotMatch(renderCatalog([open], 'events', 'courses'), /Learn more/);
+  assert.match(renderEventPage(event()), /<body>/);
+});
