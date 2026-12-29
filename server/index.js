@@ -32,6 +32,10 @@ app.use('/api/courses', coursesRouter);
 app.use('/api/event-survey', surveyRouter);
 app.use('/api/small-group-training', smallGroupRouter);
 
+app.get(['/small-group-training', '/small-group-training.html'], (_req, res) => {
+  res.redirect(302, '/classes');
+});
+
 /** Match Vercel cleanUrls locally (e.g. /about → about.html). */
 function cleanUrls(req, res, next) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {

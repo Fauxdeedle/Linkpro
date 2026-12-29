@@ -57,4 +57,4 @@ Courses: Live Courses `/live-events`, Video Courses `/courses`, Training `/class
 Peak `/peak-athleticism`. Blog `/blog`.
 CTA: Book a Consultation `/#contact`.
 
-Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, small-group training, individual courses, seminars, retreats, sales pages, blog posts.
+Not in the main nav: Reviews, SomaTherapy, Rams, Media Kit, individual courses, seminars, retreats, sales pages, blog posts. Small-group training lives on `/classes`.

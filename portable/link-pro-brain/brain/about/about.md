@@ -23,7 +23,7 @@ Dr. Jason Amstutz personally delivers clinical treatment: assessment, treatment 
 
 Other practitioners lead their lanes:
 
-- Max Karish: ELDOA and related training
+- Max Karish: ELDOA and small-group training
 - Nicolette David: yoga and somatic education
 
 Do not write that every session in the building is conducted by Dr. Amstutz. Clinical care is his. Classes and somatic work are not.
